@@ -250,7 +250,24 @@ code { padding: 0.1em 0.35em; border: 1px solid var(--border); border-radius: 5p
   .page-produce { justify-self: end; margin-top: -25px; }
   .docs-layout { padding-top: 38px; }
   .doc-section { padding: 24px 20px; }
-  .data-table { display: block; overflow-x: auto; white-space: nowrap; }
+  /* A wide table scrolls inside its own box, never the page. Cells wrap
+     (a one-line cell ran some 900 px wide), and a shadow shows on each
+     edge that still has columns: the covers ride with the content
+     (local) and hide the shadow (scroll) once that edge is reached. */
+  .data-table {
+    --table-bg: color-mix(in srgb, var(--card) 80%, var(--paper));
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    background:
+      linear-gradient(to right, var(--table-bg) 30%, transparent) left center / 40px 100% no-repeat local,
+      linear-gradient(to left, var(--table-bg) 30%, transparent) right center / 40px 100% no-repeat local,
+      radial-gradient(farthest-side at 0 50%, color-mix(in srgb, var(--ink) 32%, transparent), transparent) left center / 16px 100% no-repeat scroll,
+      radial-gradient(farthest-side at 100% 50%, color-mix(in srgb, var(--ink) 32%, transparent), transparent) right center / 16px 100% no-repeat scroll,
+      var(--table-bg);
+  }
+  .data-table th, .data-table td { min-width: 7.5rem; white-space: normal; }
   .contact-card { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; }
 }

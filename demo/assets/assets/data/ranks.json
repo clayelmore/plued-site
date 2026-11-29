@@ -1,0 +1,5251 @@
+{
+ "version": 2,
+ "groups": {
+  "fruit": 79,
+  "vegetable": 151,
+  "nuts_dried": 23
+ },
+ "ranks": {
+  "abate_fetel_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "acorn_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "adora_seedless_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "akane_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "alfalfa_sprouts": [
+   67,
+   151,
+   "vegetable"
+  ],
+  "alkmene_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "almonds": [
+   4,
+   23,
+   "nuts_dried"
+  ],
+  "amaranth_leaves_all_sizes": [
+   10,
+   151,
+   "vegetable"
+  ],
+  "ambrosia_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "anaheim_pepper": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "anise": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "anjou_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "anjou_pears_red": [
+   67,
+   79,
+   "fruit"
+  ],
+  "apple_bananas_manzano": [
+   57,
+   79,
+   "fruit"
+  ],
+  "apple_rings_dried": [
+   19,
+   23,
+   "nuts_dried"
+  ],
+  "apples_antares": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_baldwin": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_cn121": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_dalinette": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_greening_ri": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_haralson": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_liberty": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_macoun": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_melrose": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_northern_spy": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_orleans": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_rosinette": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_scilate_envy": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apples_wurtwinning_bloss": [
+   73,
+   79,
+   "fruit"
+  ],
+  "apricots": [
+   33,
+   79,
+   "fruit"
+  ],
+  "apricots_dried": [
+   16,
+   23,
+   "nuts_dried"
+  ],
+  "apriums": [
+   33,
+   79,
+   "fruit"
+  ],
+  "arra_thirty_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "arra_thirtytwo_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "arra_twentyeight_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "arra_twentyseven_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "arracach": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "artichoke": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "artichokes_baby_cocktail": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "artichokes_purple": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "artichokes_rouge_salambo": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "arugula": [
+   22,
+   151,
+   "vegetable"
+  ],
+  "asian_nashi_pears_brown": [
+   63,
+   79,
+   "fruit"
+  ],
+  "asian_nashi_pears_white": [
+   63,
+   79,
+   "fruit"
+  ],
+  "asian_pears": [
+   63,
+   79,
+   "fruit"
+  ],
+  "asparagus_green": [
+   36,
+   151,
+   "vegetable"
+  ],
+  "asparagus_green_bunch": [
+   36,
+   151,
+   "vegetable"
+  ],
+  "asparagus_purple": [
+   36,
+   151,
+   "vegetable"
+  ],
+  "asparagus_purple_bunch": [
+   36,
+   151,
+   "vegetable"
+  ],
+  "asparagus_tips": [
+   36,
+   151,
+   "vegetable"
+  ],
+  "asparagus_white": [
+   36,
+   151,
+   "vegetable"
+  ],
+  "asparagus_white_bunch": [
+   36,
+   151,
+   "vegetable"
+  ],
+  "atemoyas": [
+   50,
+   79,
+   "fruit"
+  ],
+  "aura_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "aurora_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "aurora_southern_rose_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "autumncrisp_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "avocado_green": [
+   22,
+   79,
+   "fruit"
+  ],
+  "avocado_hass": [
+   13,
+   79,
+   "fruit"
+  ],
+  "avocados_cocktail_seedless": [
+   13,
+   79,
+   "fruit"
+  ],
+  "avocados_pinkerton": [
+   13,
+   79,
+   "fruit"
+  ],
+  "babaco": [
+   22,
+   79,
+   "fruit"
+  ],
+  "baby_bananas": [
+   57,
+   79,
+   "fruit"
+  ],
+  "baby_cactus_leaves": [
+   101,
+   151,
+   "vegetable"
+  ],
+  "baby_gai_choy": [
+   5,
+   151,
+   "vegetable"
+  ],
+  "baby_green_zucchini_courgette": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "baby_parsnip": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "baby_scallopini_squash": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "baby_spinach": [
+   1,
+   151,
+   "vegetable"
+  ],
+  "baby_summer_green_squash": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "banana_pepper": [
+   38,
+   151,
+   "vegetable"
+  ],
+  "banana_squash": [
+   61,
+   151,
+   "vegetable"
+  ],
+  "bananas": [
+   57,
+   79,
+   "fruit"
+  ],
+  "bananas_burro": [
+   57,
+   79,
+   "fruit"
+  ],
+  "bananas_dominique": [
+   57,
+   79,
+   "fruit"
+  ],
+  "bartlett_pears": [
+   69,
+   79,
+   "fruit"
+  ],
+  "bartlett_pears_red": [
+   69,
+   79,
+   "fruit"
+  ],
+  "basil": [
+   47,
+   151,
+   "vegetable"
+  ],
+  "basil_opal": [
+   47,
+   151,
+   "vegetable"
+  ],
+  "basil_sweet": [
+   47,
+   151,
+   "vegetable"
+  ],
+  "bay_leaves": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "bean_sprouts_mung": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "beans_chinese_long_snake": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "beans_fava_broad": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "beans_lima": [
+   125,
+   151,
+   "vegetable"
+  ],
+  "beans_pole_runner_stick": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "beans_purple_hull": [
+   97,
+   151,
+   "vegetable"
+  ],
+  "beans_shell": [
+   125,
+   151,
+   "vegetable"
+  ],
+  "beans_wax_yellow": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "beans_winged": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "beefsteak_tomatoes": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "beet_greens": [
+   5,
+   151,
+   "vegetable"
+  ],
+  "beets_baby_golden": [
+   130,
+   151,
+   "vegetable"
+  ],
+  "beets_baby_red": [
+   130,
+   151,
+   "vegetable"
+  ],
+  "beets_bunch": [
+   130,
+   151,
+   "vegetable"
+  ],
+  "beets_golden": [
+   130,
+   151,
+   "vegetable"
+  ],
+  "beets_loose": [
+   130,
+   151,
+   "vegetable"
+  ],
+  "belchard_chantecler_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "belgian_endive": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "belgian_endive_red": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "belgica_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "bell_pepper_brown": [
+   31,
+   151,
+   "vegetable"
+  ],
+  "bell_pepper_white": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "belle_du_jumet_pear": [
+   67,
+   79,
+   "fruit"
+  ],
+  "bertanne_golden_russet_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "beurre_hardy_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "black_currants": [
+   1,
+   79,
+   "fruit"
+  ],
+  "black_forest_mushrooms": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "black_grapes_seeded": [
+   57,
+   79,
+   "fruit"
+  ],
+  "black_grapes_seedless": [
+   57,
+   79,
+   "fruit"
+  ],
+  "black_plumcot": [
+   45,
+   79,
+   "fruit"
+  ],
+  "black_raspberries": [
+   13,
+   79,
+   "fruit"
+  ],
+  "black_velvet_apricot": [
+   33,
+   79,
+   "fruit"
+  ],
+  "black_walnuts": [
+   5,
+   23,
+   "nuts_dried"
+  ],
+  "blackberries": [
+   3,
+   79,
+   "fruit"
+  ],
+  "blackeyed_peas": [
+   97,
+   151,
+   "vegetable"
+  ],
+  "blood_oranges": [
+   13,
+   79,
+   "fruit"
+  ],
+  "blue_black_seeded_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "blueberries": [
+   35,
+   79,
+   "fruit"
+  ],
+  "boiling_onions": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "bok_choy": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "bok_choy_small_baby": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "bon_rouge_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "boniato": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "borage": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "bosc_pears": [
+   69,
+   79,
+   "fruit"
+  ],
+  "boskoop_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "boston_lettuce_red": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "boysenberries": [
+   35,
+   79,
+   "fruit"
+  ],
+  "braeburn_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "brazil_nuts": [
+   10,
+   23,
+   "nuts_dried"
+  ],
+  "breadfruit": [
+   60,
+   79,
+   "fruit"
+  ],
+  "broccoli": [
+   27,
+   151,
+   "vegetable"
+  ],
+  "broccoli_baby": [
+   27,
+   151,
+   "vegetable"
+  ],
+  "broccoli_rabe_chinese_broccoli": [
+   25,
+   151,
+   "vegetable"
+  ],
+  "brussels_sprouts": [
+   25,
+   151,
+   "vegetable"
+  ],
+  "brussels_sprouts_stalk": [
+   25,
+   151,
+   "vegetable"
+  ],
+  "buttercup_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "butterkin_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "butternut_squash": [
+   61,
+   151,
+   "vegetable"
+  ],
+  "cabbage_savoy_green": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "cabbage_savoy_red": [
+   38,
+   151,
+   "vegetable"
+  ],
+  "cabbage_summer_pointed": [
+   47,
+   151,
+   "vegetable"
+  ],
+  "cactus_leaves": [
+   101,
+   151,
+   "vegetable"
+  ],
+  "cactus_pear": [
+   24,
+   79,
+   "fruit"
+  ],
+  "calabaza_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "california_sweet_onion": [
+   137,
+   151,
+   "vegetable"
+  ],
+  "calypso_mango_all_sizes": [
+   24,
+   79,
+   "fruit"
+  ],
+  "cameo_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "canary_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "cantaloupe": [
+   5,
+   79,
+   "fruit"
+  ],
+  "cantaloupe_muskmelon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "cantared_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "cape_gooseberry_physalis": [
+   8,
+   79,
+   "fruit"
+  ],
+  "cape_rose_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "cara_cara_navel_oranges": [
+   13,
+   79,
+   "fruit"
+  ],
+  "cardoon": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "carnival_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "carrots_baby": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "carrots_bunch": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "carrots_french": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "carrots_loose": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "carrots_purple_red_beta_sweet": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "carrots_sticks": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "casaba_melon": [
+   35,
+   79,
+   "fruit"
+  ],
+  "cashews": [
+   12,
+   23,
+   "nuts_dried"
+  ],
+  "cauliflower": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "cauliflower_baby": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "cauliflower_green": [
+   38,
+   151,
+   "vegetable"
+  ],
+  "cauliflower_purple": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "cauliflower_romanesco": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "celery": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "celery_hearts": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "celery_loose_stalk": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "celery_root_celeriac": [
+   117,
+   151,
+   "vegetable"
+  ],
+  "celery_root_with_leaves": [
+   117,
+   151,
+   "vegetable"
+  ],
+  "champagne_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "chanterelle_mushrooms": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "charentais_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "charles_ross_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "chasselas_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "chayote_squash": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "cherimoya": [
+   50,
+   79,
+   "fruit"
+  ],
+  "cherries_hr87_timberline": [
+   63,
+   79,
+   "fruit"
+  ],
+  "cherries_rl100_audra_rose": [
+   63,
+   79,
+   "fruit"
+  ],
+  "cherry_tomatoes": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "cherry_tomatoes_yellow": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "chervil": [
+   32,
+   151,
+   "vegetable"
+  ],
+  "chestnuts": [
+   15,
+   23,
+   "nuts_dried"
+  ],
+  "chickpeas_fresh": [
+   125,
+   151,
+   "vegetable"
+  ],
+  "chili_pepper_dried": [
+   119,
+   151,
+   "vegetable"
+  ],
+  "chili_peppers_yellow": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "chinese_yali_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "chipilin_leaf": [
+   10,
+   151,
+   "vegetable"
+  ],
+  "chives": [
+   38,
+   151,
+   "vegetable"
+  ],
+  "choy_sum": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "choy_sum_baby": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "cilantro": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "cinnabar_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "civg198_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "civni_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "clara_friis_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "clementine_tangerine": [
+   30,
+   79,
+   "fruit"
+  ],
+  "clementine_tangerine_untreated": [
+   30,
+   79,
+   "fruit"
+  ],
+  "clementine_tangerine_with_leaves": [
+   30,
+   79,
+   "fruit"
+  ],
+  "clementines": [
+   30,
+   79,
+   "fruit"
+  ],
+  "cocktail_tomatoes_on_vine": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "coconut_husked": [
+   66,
+   79,
+   "fruit"
+  ],
+  "coconut_in_husk": [
+   66,
+   79,
+   "fruit"
+  ],
+  "collard_greens": [
+   14,
+   151,
+   "vegetable"
+  ],
+  "comice_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "concord_grapes": [
+   60,
+   79,
+   "fruit"
+  ],
+  "concorde_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "conference_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "coop_43_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "corn_indian_strawberry": [
+   133,
+   151,
+   "vegetable"
+  ],
+  "corn_sweet_baby": [
+   133,
+   151,
+   "vegetable"
+  ],
+  "corn_sweet_bi_color": [
+   133,
+   151,
+   "vegetable"
+  ],
+  "corn_white_trimmed": [
+   133,
+   151,
+   "vegetable"
+  ],
+  "corn_yellow_trimmed": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "cortland_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "cosmic_crisp_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "cox_orange_pippin_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "crab_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "cranberries": [
+   45,
+   79,
+   "fruit"
+  ],
+  "cremini_mushrooms": [
+   36,
+   151,
+   "vegetable"
+  ],
+  "crenshaw_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "crimson_delight_sunrise_magic_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "crimson_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "cripps_red_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "cripps_red_sundowner_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "crispin_mutsu_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "criterion_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "crown_prince_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "cubanelle_pepper": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "cucumber": [
+   122,
+   151,
+   "vegetable"
+  ],
+  "cucumber_armenian": [
+   122,
+   151,
+   "vegetable"
+  ],
+  "cucumber_japanese_white": [
+   122,
+   151,
+   "vegetable"
+  ],
+  "cucumber_lemon": [
+   125,
+   151,
+   "vegetable"
+  ],
+  "currants_red": [
+   13,
+   79,
+   "fruit"
+  ],
+  "daikon": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "dancy_tangerines": [
+   35,
+   79,
+   "fruit"
+  ],
+  "dandelion_greens": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "dates_dried": [
+   21,
+   23,
+   "nuts_dried"
+  ],
+  "dates_fresh": [
+   19,
+   23,
+   "nuts_dried"
+  ],
+  "dates_medjool": [
+   19,
+   23,
+   "nuts_dried"
+  ],
+  "dazzle_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "dekopon_tangerine": [
+   35,
+   79,
+   "fruit"
+  ],
+  "delblush_tentation_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "delicata_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "delta_seedless_oranges": [
+   13,
+   79,
+   "fruit"
+  ],
+  "dessert_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "destivale_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "dill": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "dill_baby": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "dill_pickling": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "discovery_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "dragon_fruit_red": [
+   24,
+   79,
+   "fruit"
+  ],
+  "dried_figs": [
+   18,
+   23,
+   "nuts_dried"
+  ],
+  "dried_tomatoes": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "durondeau_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "dutch_white_cabbage": [
+   47,
+   151,
+   "vegetable"
+  ],
+  "early_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "eggplant": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "eggplant_baby": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "eggplant_baby_white": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "eggplant_chinese": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "eggplant_japanese": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "eggplant_thai": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "eggplant_white": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "ellendale_tangerine": [
+   35,
+   79,
+   "fruit"
+  ],
+  "elongated_green_pepper": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "elongated_orange_pepper": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "elongated_red_pepper": [
+   31,
+   151,
+   "vegetable"
+  ],
+  "elongated_white_pepper": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "elongated_yellow_pepper": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "elstar_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "emmons_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "empire_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "endive_chicory": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "english_cucumber": [
+   122,
+   151,
+   "vegetable"
+  ],
+  "enjoya_stripy_bell_peppers_all_sizes": [
+   31,
+   151,
+   "vegetable"
+  ],
+  "enoki_mushrooms": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "epazote": [
+   97,
+   151,
+   "vegetable"
+  ],
+  "escarole_batavian_chicory_green": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "escarole_red": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "evelina_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "evercrisp_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "fairchild_tangerine": [
+   35,
+   79,
+   "fruit"
+  ],
+  "fall_glo_tangerines": [
+   35,
+   79,
+   "fruit"
+  ],
+  "feijoa": [
+   45,
+   79,
+   "fruit"
+  ],
+  "fennel_anise": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "fennel_leaves": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "fiddlehead_ferns": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "fiesta_apples_all_sizes": [
+   73,
+   79,
+   "fruit"
+  ],
+  "figs_black": [
+   63,
+   79,
+   "fruit"
+  ],
+  "figs_brown": [
+   63,
+   79,
+   "fruit"
+  ],
+  "figs_white_green": [
+   63,
+   79,
+   "fruit"
+  ],
+  "filberts": [
+   1,
+   23,
+   "nuts_dried"
+  ],
+  "fine_beans": [
+   73,
+   151,
+   "vegetable"
+  ],
+  "fireside_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "flamingo_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "flat_peaches_white_saturn_donut": [
+   44,
+   79,
+   "fruit"
+  ],
+  "flat_yellow_nectarine": [
+   49,
+   79,
+   "fruit"
+  ],
+  "foo_qua_bitter_melon": [
+   29,
+   151,
+   "vegetable"
+  ],
+  "forelle_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "fragrant_pears": [
+   63,
+   79,
+   "fruit"
+  ],
+  "francis_mango": [
+   24,
+   79,
+   "fruit"
+  ],
+  "french_afternoon_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "french_breakfast_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "french_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "frisee": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "fuji_apples": [
+   78,
+   79,
+   "fruit"
+  ],
+  "fuji_brak_apples": [
+   78,
+   79,
+   "fruit"
+  ],
+  "gai_choy": [
+   5,
+   151,
+   "vegetable"
+  ],
+  "gai_lan": [
+   25,
+   151,
+   "vegetable"
+  ],
+  "gala_apples": [
+   77,
+   79,
+   "fruit"
+  ],
+  "galangal_root": [
+   150,
+   151,
+   "vegetable"
+  ],
+  "galia_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "garlic": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "garlic_chives_all_sizes": [
+   32,
+   151,
+   "vegetable"
+  ],
+  "garlic_elephant": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "garlic_fresh_leaves": [
+   32,
+   151,
+   "vegetable"
+  ],
+  "garlic_one_clove_types": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "garlic_regular_smoked": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "garlic_string": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "gem_avocados": [
+   13,
+   79,
+   "fruit"
+  ],
+  "gem_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "giga_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "ginger_gold_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "ginger_root": [
+   150,
+   151,
+   "vegetable"
+  ],
+  "gloster_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "gobo_root": [
+   148,
+   151,
+   "vegetable"
+  ],
+  "gold_honeydew_melon": [
+   50,
+   79,
+   "fruit"
+  ],
+  "golden_delicious_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "golden_delicious_blush_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "golden_delicious_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "golden_kiwifruit": [
+   8,
+   79,
+   "fruit"
+  ],
+  "golden_nugget_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "golden_raspberries": [
+   13,
+   79,
+   "fruit"
+  ],
+  "gooseberries": [
+   19,
+   79,
+   "fruit"
+  ],
+  "granny_smith_apples": [
+   69,
+   79,
+   "fruit"
+  ],
+  "granny_smith_red_apples": [
+   69,
+   79,
+   "fruit"
+  ],
+  "grape_teardrop_tomatoes": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "grapefruit_deep_red": [
+   17,
+   79,
+   "fruit"
+  ],
+  "grapefruit_ruby_red": [
+   17,
+   79,
+   "fruit"
+  ],
+  "grapefruit_ruby_red_pink": [
+   17,
+   79,
+   "fruit"
+  ],
+  "grapefruit_untreated": [
+   21,
+   79,
+   "fruit"
+  ],
+  "grapefruit_white": [
+   21,
+   79,
+   "fruit"
+  ],
+  "grapes_ardthirtysix_arra_cherry_crush": [
+   57,
+   79,
+   "fruit"
+  ],
+  "grapes_fantasy_marroo": [
+   57,
+   79,
+   "fruit"
+  ],
+  "grapes_muscat_de_hambourg": [
+   57,
+   79,
+   "fruit"
+  ],
+  "grapes_red_seeded": [
+   57,
+   79,
+   "fruit"
+  ],
+  "grapes_red_seedless": [
+   57,
+   79,
+   "fruit"
+  ],
+  "grapes_white_green_seeded": [
+   57,
+   79,
+   "fruit"
+  ],
+  "grapes_white_green_seedless": [
+   57,
+   79,
+   "fruit"
+  ],
+  "gravenstein_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "gravenstein_red_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "green_bananas": [
+   57,
+   79,
+   "fruit"
+  ],
+  "green_beans": [
+   73,
+   151,
+   "vegetable"
+  ],
+  "green_bell_pepper": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "green_cabbage": [
+   47,
+   151,
+   "vegetable"
+  ],
+  "green_chili_pepper": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "green_dragon_apple": [
+   73,
+   79,
+   "fruit"
+  ],
+  "green_grapes_seedless": [
+   57,
+   79,
+   "fruit"
+  ],
+  "green_leaf_lettuce": [
+   10,
+   151,
+   "vegetable"
+  ],
+  "green_onions_scallions": [
+   64,
+   151,
+   "vegetable"
+  ],
+  "green_pears_hw624": [
+   69,
+   79,
+   "fruit"
+  ],
+  "green_peas": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "green_plumcot": [
+   45,
+   79,
+   "fruit"
+  ],
+  "guava": [
+   2,
+   79,
+   "fruit"
+  ],
+  "habanero_pepper": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "hami_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "hawaiian_plantain": [
+   73,
+   79,
+   "fruit"
+  ],
+  "heirloom_tomatoes": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "helda_flat_beans": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "heritage_reinette_varieties_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "holstein_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "homli_fruit": [
+   24,
+   79,
+   "fruit"
+  ],
+  "honey_green_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "honey_tangerines": [
+   35,
+   79,
+   "fruit"
+  ],
+  "honeycrisp_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "honeydew_melon": [
+   50,
+   79,
+   "fruit"
+  ],
+  "honeymoon_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "horned_melon_kiwano": [
+   41,
+   79,
+   "fruit"
+  ],
+  "horseradish_root": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "hot_mixed_peppers": [
+   97,
+   151,
+   "vegetable"
+  ],
+  "huaguan_autumn_glory_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "hubbard_squash": [
+   119,
+   151,
+   "vegetable"
+  ],
+  "hungarian_hot_pepper": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "hungarian_wax_pepper": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "hunnyz_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "iceberg_lettuce": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "idared_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "ifg_core_black_seedless_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "ifg_core_green_seedless_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "ifg_core_red_seedless_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "ifg_novelty_black_seedless_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "ifg_novelty_green_seedless_cotton_candy_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "ifg_novelty_red_seedless_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "ifored_r_series_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "ifored_y_series_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "ingrid_marie_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "italia_seeded_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "italian_prune_plums": [
+   45,
+   79,
+   "fruit"
+  ],
+  "jackfruit": [
+   60,
+   79,
+   "fruit"
+  ],
+  "jalapeno_pepper": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "jamaican_tangor_tangerine": [
+   35,
+   79,
+   "fruit"
+  ],
+  "japanese_red_peppers": [
+   31,
+   151,
+   "vegetable"
+  ],
+  "jazz_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "jicama": [
+   130,
+   151,
+   "vegetable"
+  ],
+  "jonagold_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "jonamac_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "jonathan_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "juice_oranges": [
+   13,
+   79,
+   "fruit"
+  ],
+  "juici_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "jupiter_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "kabocha_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "kale_curly": [
+   5,
+   151,
+   "vegetable"
+  ],
+  "kale_red": [
+   5,
+   151,
+   "vegetable"
+  ],
+  "kale_sprouts": [
+   5,
+   151,
+   "vegetable"
+  ],
+  "karma_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "key_limes": [
+   41,
+   79,
+   "fruit"
+  ],
+  "king_royal_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "kinnow_mandarins": [
+   35,
+   79,
+   "fruit"
+  ],
+  "kiwifruit": [
+   8,
+   79,
+   "fruit"
+  ],
+  "kohlrabi": [
+   64,
+   151,
+   "vegetable"
+  ],
+  "kohlrabi_purple_red": [
+   64,
+   151,
+   "vegetable"
+  ],
+  "korean_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "kumquats": [
+   19,
+   79,
+   "fruit"
+  ],
+  "lady_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "lady_williams_apples_all_sizes": [
+   73,
+   79,
+   "fruit"
+  ],
+  "laxtons_fortune_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "leeks": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "leeks_baby": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "leeks_baby_bunch": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "leeks_regular_bunch": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "lemonade_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "lemongrass": [
+   133,
+   151,
+   "vegetable"
+  ],
+  "lemons": [
+   24,
+   79,
+   "fruit"
+  ],
+  "lemons_untreated": [
+   24,
+   79,
+   "fruit"
+  ],
+  "lettuce_bibb_flat_round": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "lettuce_boston_butter": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "lettuce_catalogna": [
+   1,
+   151,
+   "vegetable"
+  ],
+  "lettuce_hydroponic": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "lettuce_lollo_bionda": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "lettuce_lollo_rossa": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "lettuce_mache": [
+   27,
+   151,
+   "vegetable"
+  ],
+  "lettuce_mignonette": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "lettuce_mixed_small_leaf_salad": [
+   10,
+   151,
+   "vegetable"
+  ],
+  "lettuce_oak_leaf_green": [
+   10,
+   151,
+   "vegetable"
+  ],
+  "lima_oranges": [
+   13,
+   79,
+   "fruit"
+  ],
+  "limequats": [
+   19,
+   79,
+   "fruit"
+  ],
+  "limes": [
+   41,
+   79,
+   "fruit"
+  ],
+  "lochbuie_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "loganberries": [
+   35,
+   79,
+   "fruit"
+  ],
+  "lolipop_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "long_hot_pepper_green": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "long_hot_red_peppers": [
+   97,
+   151,
+   "vegetable"
+  ],
+  "longan": [
+   8,
+   79,
+   "fruit"
+  ],
+  "loquats": [
+   45,
+   79,
+   "fruit"
+  ],
+  "lord_lambourne_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "lotus_root": [
+   115,
+   151,
+   "vegetable"
+  ],
+  "lucyglo_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "lucyrose_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "ludacrisp_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "lychees": [
+   33,
+   79,
+   "fruit"
+  ],
+  "macadamia_nuts": [
+   12,
+   23,
+   "nuts_dried"
+  ],
+  "madrona": [
+   2,
+   79,
+   "fruit"
+  ],
+  "magic_star_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "malanga": [
+   146,
+   151,
+   "vegetable"
+  ],
+  "mamey": [
+   41,
+   79,
+   "fruit"
+  ],
+  "mango_green": [
+   24,
+   79,
+   "fruit"
+  ],
+  "mango_kensington_pride": [
+   24,
+   79,
+   "fruit"
+  ],
+  "mango_r2e2": [
+   24,
+   79,
+   "fruit"
+  ],
+  "mango_ripe_ready_to_eat": [
+   24,
+   79,
+   "fruit"
+  ],
+  "mango_yellow": [
+   24,
+   79,
+   "fruit"
+  ],
+  "mangoes_red": [
+   24,
+   79,
+   "fruit"
+  ],
+  "mangosteen": [
+   50,
+   79,
+   "fruit"
+  ],
+  "mariri_red_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "marjoram": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "maui_onion": [
+   137,
+   151,
+   "vegetable"
+  ],
+  "mayan_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "mcintosh_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "melogold_grapefruit": [
+   21,
+   79,
+   "fruit"
+  ],
+  "melon_glasshouse_netted": [
+   5,
+   79,
+   "fruit"
+  ],
+  "melon_ogen": [
+   5,
+   79,
+   "fruit"
+  ],
+  "meridol_papaya": [
+   5,
+   79,
+   "fruit"
+  ],
+  "meyer_lemons": [
+   24,
+   79,
+   "fruit"
+  ],
+  "michaelmas_red_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "mickey_lee_watermelon": [
+   29,
+   79,
+   "fruit"
+  ],
+  "midknight_orange": [
+   13,
+   79,
+   "fruit"
+  ],
+  "midnight_beauty_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "migo_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "milwa_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "mini_watermelon": [
+   29,
+   79,
+   "fruit"
+  ],
+  "minneola_tangelos": [
+   35,
+   79,
+   "fruit"
+  ],
+  "minnewashta_zestar_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "mint": [
+   73,
+   151,
+   "vegetable"
+  ],
+  "mixed_nuts": [
+   8,
+   23,
+   "nuts_dried"
+  ],
+  "morel_mushrooms": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "morita_chili_peppers": [
+   97,
+   151,
+   "vegetable"
+  ],
+  "mushrooms_cep": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "mushrooms_fairy_ring_champignon": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "mushrooms_grey_tricholoma": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "mushrooms_grisette": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "mushrooms_horn_of_plenty_black_trumpet": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "mushrooms_pioppino": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "musk_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "mustard_greens": [
+   5,
+   151,
+   "vegetable"
+  ],
+  "napa_cabbage": [
+   38,
+   151,
+   "vegetable"
+  ],
+  "navel_oranges": [
+   13,
+   79,
+   "fruit"
+  ],
+  "nectarine_nectavigne_red_flesh": [
+   49,
+   79,
+   "fruit"
+  ],
+  "nectarines_white": [
+   49,
+   79,
+   "fruit"
+  ],
+  "nectarines_yellow": [
+   49,
+   79,
+   "fruit"
+  ],
+  "negro_peppers": [
+   117,
+   151,
+   "vegetable"
+  ],
+  "new_mexico_pepper": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "new_zealand_spinach": [
+   14,
+   151,
+   "vegetable"
+  ],
+  "nicogreen_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "nicoter_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "noble_juicy_crunch_mandarins": [
+   35,
+   79,
+   "fruit"
+  ],
+  "nyame_white": [
+   147,
+   151,
+   "vegetable"
+  ],
+  "nyame_yellow": [
+   147,
+   151,
+   "vegetable"
+  ],
+  "oak_leaf_lettuce": [
+   10,
+   151,
+   "vegetable"
+  ],
+  "okra_chinese": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "okra_red": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "okra_regular_green": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "ong_choy": [
+   22,
+   151,
+   "vegetable"
+  ],
+  "onions_bulb": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "onions_pickling_white": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "onions_sweet_red_italian_flat": [
+   137,
+   151,
+   "vegetable"
+  ],
+  "opal_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "orange_bell_pepper": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "orange_cauliflower": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "orange_cherry_tomatoes_all_sizes": [
+   101,
+   151,
+   "vegetable"
+  ],
+  "orange_flesh_cantaline_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "orange_tree_leaf": [
+   32,
+   151,
+   "vegetable"
+  ],
+  "oranges_m4_dulce_navels": [
+   13,
+   79,
+   "fruit"
+  ],
+  "oranges_maltaise": [
+   13,
+   79,
+   "fruit"
+  ],
+  "oranges_navelate": [
+   13,
+   79,
+   "fruit"
+  ],
+  "oranges_navelina": [
+   13,
+   79,
+   "fruit"
+  ],
+  "oranges_pera": [
+   13,
+   79,
+   "fruit"
+  ],
+  "oranges_salustiana": [
+   13,
+   79,
+   "fruit"
+  ],
+  "oranges_shamouti": [
+   13,
+   79,
+   "fruit"
+  ],
+  "oranges_untreated": [
+   13,
+   79,
+   "fruit"
+  ],
+  "oregano": [
+   97,
+   151,
+   "vegetable"
+  ],
+  "oro_blanco_sweetie_grapefruit": [
+   21,
+   79,
+   "fruit"
+  ],
+  "oyster_mushrooms": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "oyster_plant_salsify": [
+   119,
+   151,
+   "vegetable"
+  ],
+  "pacific_rose_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "packham_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "papalo": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "papaya_cooking_mexican": [
+   5,
+   79,
+   "fruit"
+  ],
+  "papaya_regular": [
+   5,
+   79,
+   "fruit"
+  ],
+  "papaya_solo_sunrise": [
+   5,
+   79,
+   "fruit"
+  ],
+  "parsley_curly": [
+   29,
+   151,
+   "vegetable"
+  ],
+  "parsley_italian_flat_leaf": [
+   29,
+   151,
+   "vegetable"
+  ],
+  "parsley_root": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "parsnips": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "pasilla_pepper_green": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "pasilla_pod_peppers": [
+   117,
+   151,
+   "vegetable"
+  ],
+  "pasilla_red_peppers": [
+   97,
+   151,
+   "vegetable"
+  ],
+  "passion_fire_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "passion_fruit_curuba": [
+   30,
+   79,
+   "fruit"
+  ],
+  "passion_fruit_granadilla": [
+   30,
+   79,
+   "fruit"
+  ],
+  "passion_fruit_granadilla_yellow": [
+   30,
+   79,
+   "fruit"
+  ],
+  "passion_fruit_purple": [
+   30,
+   79,
+   "fruit"
+  ],
+  "paulared_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "pazazz_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "peaches_flat_yellow_flesh": [
+   44,
+   79,
+   "fruit"
+  ],
+  "peaches_indian": [
+   44,
+   79,
+   "fruit"
+  ],
+  "peaches_red_flesh": [
+   44,
+   79,
+   "fruit"
+  ],
+  "peaches_white_flesh": [
+   44,
+   79,
+   "fruit"
+  ],
+  "peaches_yellow_flesh": [
+   44,
+   79,
+   "fruit"
+  ],
+  "peanuts": [
+   5,
+   23,
+   "nuts_dried"
+  ],
+  "pearl_onions": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "pears_alexander_lucas": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_angelys": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_carmen": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_general_leclerc": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_guyot": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_harovin_sundown": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_josephine": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_louise_bonne": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_passe_crassane": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_rocha": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_rosemarie": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_santa_maria": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_starkrimson": [
+   69,
+   79,
+   "fruit"
+  ],
+  "pears_taylors_gold": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pears_triumph_de_vienne": [
+   67,
+   79,
+   "fruit"
+  ],
+  "pecans": [
+   2,
+   23,
+   "nuts_dried"
+  ],
+  "pepino_melon": [
+   50,
+   79,
+   "fruit"
+  ],
+  "peppermint_mint": [
+   73,
+   151,
+   "vegetable"
+  ],
+  "persian_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "persimmon": [
+   50,
+   79,
+   "fruit"
+  ],
+  "persimmon_american_regular": [
+   50,
+   79,
+   "fruit"
+  ],
+  "pickling_cucumbers": [
+   125,
+   151,
+   "vegetable"
+  ],
+  "piel_de_sapo_melon": [
+   50,
+   79,
+   "fruit"
+  ],
+  "pimiento_pepper": [
+   31,
+   151,
+   "vegetable"
+  ],
+  "pine_nuts": [
+   5,
+   23,
+   "nuts_dried"
+  ],
+  "pineapple": [
+   30,
+   79,
+   "fruit"
+  ],
+  "pineapple_dried": [
+   23,
+   23,
+   "nuts_dried"
+  ],
+  "pineapple_jet_fresh": [
+   30,
+   79,
+   "fruit"
+  ],
+  "pineapple_mini": [
+   30,
+   79,
+   "fruit"
+  ],
+  "pineapple_perola": [
+   30,
+   79,
+   "fruit"
+  ],
+  "pink_lady_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "pink_porcelain_doll_pumpkin": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "pinole_peppers": [
+   97,
+   151,
+   "vegetable"
+  ],
+  "pinova_apple": [
+   73,
+   79,
+   "fruit"
+  ],
+  "pippin_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "pistachios": [
+   10,
+   23,
+   "nuts_dried"
+  ],
+  "pitahaya_red_flesh_fire_dragons": [
+   24,
+   79,
+   "fruit"
+  ],
+  "pitahaya_yellow": [
+   24,
+   79,
+   "fruit"
+  ],
+  "plantains": [
+   73,
+   79,
+   "fruit"
+  ],
+  "plumac_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "plumcot": [
+   45,
+   79,
+   "fruit"
+  ],
+  "plums_black": [
+   45,
+   79,
+   "fruit"
+  ],
+  "plums_green": [
+   45,
+   79,
+   "fruit"
+  ],
+  "plums_purple": [
+   45,
+   79,
+   "fruit"
+  ],
+  "plums_red": [
+   45,
+   79,
+   "fruit"
+  ],
+  "plums_tree_ripened": [
+   45,
+   79,
+   "fruit"
+  ],
+  "plums_yellow": [
+   45,
+   79,
+   "fruit"
+  ],
+  "poblano_pepper": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "polk_greens": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "pomegranate": [
+   50,
+   79,
+   "fruit"
+  ],
+  "portabella_mushrooms": [
+   61,
+   151,
+   "vegetable"
+  ],
+  "potato_creamer_red": [
+   135,
+   151,
+   "vegetable"
+  ],
+  "potato_creamer_white": [
+   135,
+   151,
+   "vegetable"
+  ],
+  "potato_long_white": [
+   135,
+   151,
+   "vegetable"
+  ],
+  "potato_purple": [
+   130,
+   151,
+   "vegetable"
+  ],
+  "prema17_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "prema280_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "president_plums_all_sizes": [
+   45,
+   79,
+   "fruit"
+  ],
+  "prince_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "prunes": [
+   17,
+   23,
+   "nuts_dried"
+  ],
+  "prunes_fresh": [
+   45,
+   79,
+   "fruit"
+  ],
+  "pummelo_red": [
+   8,
+   79,
+   "fruit"
+  ],
+  "pummelo_white": [
+   8,
+   79,
+   "fruit"
+  ],
+  "pumpkin": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "pumpkin_jumbo": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "pumpkin_mini": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "pumpkin_pie": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "pumpkin_vine": [
+   32,
+   151,
+   "vegetable"
+  ],
+  "pumpkin_white": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "pumpkin_white_mini": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "purple_bell_pepper": [
+   43,
+   151,
+   "vegetable"
+  ],
+  "purple_herb": [
+   47,
+   151,
+   "vegetable"
+  ],
+  "qtee_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "queen_pineapple": [
+   30,
+   79,
+   "fruit"
+  ],
+  "quelites": [
+   22,
+   151,
+   "vegetable"
+  ],
+  "quince": [
+   57,
+   79,
+   "fruit"
+  ],
+  "rabbit_herb": [
+   29,
+   151,
+   "vegetable"
+  ],
+  "radicchio": [
+   14,
+   151,
+   "vegetable"
+  ],
+  "radicchio_castelfranco": [
+   14,
+   151,
+   "vegetable"
+  ],
+  "radicchio_treviso": [
+   14,
+   151,
+   "vegetable"
+  ],
+  "radish_black": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "radish_bunched_white": [
+   64,
+   151,
+   "vegetable"
+  ],
+  "radish_italian_red": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "radish_red": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "radish_white_icicle": [
+   64,
+   151,
+   "vegetable"
+  ],
+  "radishes_red_bunch": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "rainier_cherries": [
+   63,
+   79,
+   "fruit"
+  ],
+  "raisins_black": [
+   23,
+   23,
+   "nuts_dried"
+  ],
+  "raisins_golden": [
+   22,
+   23,
+   "nuts_dried"
+  ],
+  "rambutan": [
+   33,
+   79,
+   "fruit"
+  ],
+  "rave_first_kiss_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "red_apricots": [
+   33,
+   79,
+   "fruit"
+  ],
+  "red_baking_potato": [
+   135,
+   151,
+   "vegetable"
+  ],
+  "red_bananas": [
+   57,
+   79,
+   "fruit"
+  ],
+  "red_bell_pepper": [
+   31,
+   151,
+   "vegetable"
+  ],
+  "red_black_cherries": [
+   63,
+   79,
+   "fruit"
+  ],
+  "red_cabbage": [
+   38,
+   151,
+   "vegetable"
+  ],
+  "red_cheese_peppers": [
+   31,
+   151,
+   "vegetable"
+  ],
+  "red_delicious_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "red_finger_peppers": [
+   31,
+   151,
+   "vegetable"
+  ],
+  "red_globe_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "red_jonaprince_apples_all_sizes": [
+   73,
+   79,
+   "fruit"
+  ],
+  "red_kuri_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "red_leaf_lettuce": [
+   10,
+   151,
+   "vegetable"
+  ],
+  "red_onion": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "red_onions_bunch": [
+   64,
+   151,
+   "vegetable"
+  ],
+  "red_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "red_plumcot": [
+   45,
+   79,
+   "fruit"
+  ],
+  "red_potatoes": [
+   135,
+   151,
+   "vegetable"
+  ],
+  "red_raspberries": [
+   13,
+   79,
+   "fruit"
+  ],
+  "redfield_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "redpop_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "regent_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "reine_des_reinettes_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "rhubarb_bunch": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "rhubarb_regular": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "ripe_avocados": [
+   13,
+   79,
+   "fruit"
+  ],
+  "riverbelle_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "roasted_peanuts": [
+   14,
+   23,
+   "nuts_dried"
+  ],
+  "roma_tomatoes": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "roma_tomatoes_on_the_vine": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "roma_tomatoes_on_vine": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "romaine_lettuce": [
+   10,
+   151,
+   "vegetable"
+  ],
+  "romaine_lettuce_red": [
+   10,
+   151,
+   "vegetable"
+  ],
+  "rome_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "rosemary": [
+   125,
+   151,
+   "vegetable"
+  ],
+  "round_zucchini_squash": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "royal_gala_apples": [
+   77,
+   79,
+   "fruit"
+  ],
+  "royal_mandarin": [
+   35,
+   79,
+   "fruit"
+  ],
+  "rubinette_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "rubyfrost_apple": [
+   73,
+   79,
+   "fruit"
+  ],
+  "russet_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "russet_potatoes": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "rutabaga": [
+   110,
+   151,
+   "vegetable"
+  ],
+  "sable_seedless_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "sacred_pepper_leaf": [
+   47,
+   151,
+   "vegetable"
+  ],
+  "saffron_milk_cap_mushroom": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "saffron_sweet_potato": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "sage": [
+   125,
+   151,
+   "vegetable"
+  ],
+  "santa_claus_melon": [
+   50,
+   79,
+   "fruit"
+  ],
+  "sapodillo": [
+   50,
+   79,
+   "fruit"
+  ],
+  "sapote_black": [
+   50,
+   79,
+   "fruit"
+  ],
+  "sapote_white": [
+   41,
+   79,
+   "fruit"
+  ],
+  "saskatoon_berries": [
+   5,
+   79,
+   "fruit"
+  ],
+  "saticoy_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "satsuma_mandarins": [
+   35,
+   79,
+   "fruit"
+  ],
+  "satsuma_tangerine": [
+   35,
+   79,
+   "fruit"
+  ],
+  "satsuma_tangerine_clauselina": [
+   35,
+   79,
+   "fruit"
+  ],
+  "savory": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "scallopini_squash": [
+   73,
+   151,
+   "vegetable"
+  ],
+  "scarlotta_seedless_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "sciearly_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "scilate_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "scired_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "seckel_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "seedless_lemons": [
+   24,
+   79,
+   "fruit"
+  ],
+  "serrano_pepper": [
+   109,
+   151,
+   "vegetable"
+  ],
+  "seville_oranges": [
+   13,
+   79,
+   "fruit"
+  ],
+  "shallots": [
+   149,
+   151,
+   "vegetable"
+  ],
+  "shanghai_bok_choy": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "sharlin_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "sheep_polypore_mushroom": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "shiitake_mushrooms": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "shinano_gold_yello_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "shiny_red_persimmon_all_sizes": [
+   50,
+   79,
+   "fruit"
+  ],
+  "skylar_rae_cherries": [
+   63,
+   79,
+   "fruit"
+  ],
+  "snapdragon_apple": [
+   73,
+   79,
+   "fruit"
+  ],
+  "snow_peas": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "sommerfeld_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "sonya_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "sorrel": [
+   5,
+   151,
+   "vegetable"
+  ],
+  "soursop": [
+   56,
+   79,
+   "fruit"
+  ],
+  "southern_snap_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "spaghetti_squash": [
+   143,
+   151,
+   "vegetable"
+  ],
+  "spanish_tendral_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "spartan_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "spinach_bunch": [
+   1,
+   151,
+   "vegetable"
+  ],
+  "spring_cabbage": [
+   47,
+   151,
+   "vegetable"
+  ],
+  "sprite_melon": [
+   5,
+   79,
+   "fruit"
+  ],
+  "squash_acorn_baby": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "squash_acorn_golden": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "squash_acorn_swan_white_table_queen": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "squash_australian_blue": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "squash_cucuzza": [
+   129,
+   151,
+   "vegetable"
+  ],
+  "squash_opo": [
+   129,
+   151,
+   "vegetable"
+  ],
+  "st_edmunds_pippin_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "starfruit": [
+   22,
+   79,
+   "fruit"
+  ],
+  "stayman_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "strawberries_250g": [
+   3,
+   79,
+   "fruit"
+  ],
+  "strawberries_500g": [
+   3,
+   79,
+   "fruit"
+  ],
+  "strawberries_bulk": [
+   3,
+   79,
+   "fruit"
+  ],
+  "strawberries_bulk_3_pack_3_pints": [
+   3,
+   79,
+   "fruit"
+  ],
+  "strawberries_long_stemmed": [
+   3,
+   79,
+   "fruit"
+  ],
+  "strawberries_pint": [
+   3,
+   79,
+   "fruit"
+  ],
+  "strawberries_quart": [
+   3,
+   79,
+   "fruit"
+  ],
+  "sturmer_pippin_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "sugar_apple": [
+   35,
+   79,
+   "fruit"
+  ],
+  "sugar_snap_peas": [
+   50,
+   151,
+   "vegetable"
+  ],
+  "sugarbee_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "sugrafiftyfour_novelty_seedless_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "sugrafiftysix_green_seedless_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "sugrafiftythree_red_seedless_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "sugrafortynine_black_seedless_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "sugraone_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "summer_squash_patty_pan": [
+   73,
+   151,
+   "vegetable"
+  ],
+  "sunburst_tangerines": [
+   35,
+   79,
+   "fruit"
+  ],
+  "sunburst_yellow_squash": [
+   73,
+   151,
+   "vegetable"
+  ],
+  "sunchokes": [
+   143,
+   151,
+   "vegetable"
+  ],
+  "sunflower_seeds": [
+   3,
+   23,
+   "nuts_dried"
+  ],
+  "sunions_tearless_sweet_onions": [
+   137,
+   151,
+   "vegetable"
+  ],
+  "sunny_gold_yellow_mini_seedless_watermelon": [
+   29,
+   79,
+   "fruit"
+  ],
+  "sweet_dumpling_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "sweet_mama_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "sweet_onion": [
+   137,
+   151,
+   "vegetable"
+  ],
+  "sweet_onions_all_sizes": [
+   137,
+   151,
+   "vegetable"
+  ],
+  "sweet_pixie_plums": [
+   45,
+   79,
+   "fruit"
+  ],
+  "sweet_potato": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "sweet_potatoes_golden": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "sweet_potatoes_white": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "sweet_potatoes_yam": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "sweet_scarlet_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "sweet_sensation_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "sweetango_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "sweetheart_tearless_red_onions": [
+   137,
+   151,
+   "vegetable"
+  ],
+  "sweeties_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "swiss_chard_green": [
+   4,
+   151,
+   "vegetable"
+  ],
+  "swiss_chard_red": [
+   4,
+   151,
+   "vegetable"
+  ],
+  "swiss_gourmet_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "tabasco_pepper": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "tamarillo_golden": [
+   24,
+   79,
+   "fruit"
+  ],
+  "tamarillo_red": [
+   24,
+   79,
+   "fruit"
+  ],
+  "tamarind": [
+   79,
+   79,
+   "fruit"
+  ],
+  "tangelo": [
+   35,
+   79,
+   "fruit"
+  ],
+  "tangelo_jamaican_ugli": [
+   35,
+   79,
+   "fruit"
+  ],
+  "tangerines": [
+   35,
+   79,
+   "fruit"
+  ],
+  "tangerines_honey_murcott": [
+   35,
+   79,
+   "fruit"
+  ],
+  "tangerines_imperial": [
+   35,
+   79,
+   "fruit"
+  ],
+  "tangerines_mandarins_tango_seedless": [
+   35,
+   79,
+   "fruit"
+  ],
+  "tangerines_nova": [
+   35,
+   79,
+   "fruit"
+  ],
+  "taro_root": [
+   145,
+   151,
+   "vegetable"
+  ],
+  "tarragon": [
+   101,
+   151,
+   "vegetable"
+  ],
+  "tasti_lee_tomatoes": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "teardrop_pear_tomatoes_yellow": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "temple_oranges": [
+   13,
+   79,
+   "fruit"
+  ],
+  "tessa_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "texas_mustard_greens": [
+   5,
+   151,
+   "vegetable"
+  ],
+  "texas_sweet_onion": [
+   137,
+   151,
+   "vegetable"
+  ],
+  "thomcord_grapes": [
+   57,
+   79,
+   "fruit"
+  ],
+  "thyme": [
+   87,
+   151,
+   "vegetable"
+  ],
+  "tomatillos": [
+   115,
+   151,
+   "vegetable"
+  ],
+  "tomatoes_cherry_red_on_vine": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "tomatoes_cherry_yellow_on_vine": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "tomatoes_cocktail_red": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "tomatoes_greenhouse": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "tomatoes_native_home_grown": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "tomatoes_on_the_vine": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "tomatoes_regular": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "tomatoes_regular_orange_on_vine": [
+   101,
+   151,
+   "vegetable"
+  ],
+  "tomatoes_regular_yellow_on_vine": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "tomatoes_roma_yellow": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "tosca_pear": [
+   67,
+   79,
+   "fruit"
+  ],
+  "tree_ripened_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "turban_squash": [
+   123,
+   151,
+   "vegetable"
+  ],
+  "turnip_baby": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "turnip_bunch_banded": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "turnip_greens": [
+   1,
+   151,
+   "vegetable"
+  ],
+  "turnip_white": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "turnip_yellow": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "turnips": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "tuscan_kale": [
+   5,
+   151,
+   "vegetable"
+  ],
+  "valencia_oranges": [
+   17,
+   79,
+   "fruit"
+  ],
+  "vegetable_marrow": [
+   67,
+   151,
+   "vegetable"
+  ],
+  "vidalia_onion": [
+   137,
+   151,
+   "vegetable"
+  ],
+  "vine_ripe_tomatoes": [
+   82,
+   151,
+   "vegetable"
+  ],
+  "virginia_gold_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "walla_walla_onion": [
+   137,
+   151,
+   "vegetable"
+  ],
+  "walnuts": [
+   9,
+   23,
+   "nuts_dried"
+  ],
+  "water_chestnuts": [
+   137,
+   151,
+   "vegetable"
+  ],
+  "watercress": [
+   5,
+   151,
+   "vegetable"
+  ],
+  "watermelon_orange_seedless": [
+   29,
+   79,
+   "fruit"
+  ],
+  "watermelon_red": [
+   29,
+   79,
+   "fruit"
+  ],
+  "watermelon_red_small_seeds": [
+   29,
+   79,
+   "fruit"
+  ],
+  "white_baking_potato": [
+   135,
+   151,
+   "vegetable"
+  ],
+  "white_button_mushrooms": [
+   61,
+   151,
+   "vegetable"
+  ],
+  "white_flesh_flat_nectarine": [
+   49,
+   79,
+   "fruit"
+  ],
+  "white_flesh_nectarine": [
+   49,
+   79,
+   "fruit"
+  ],
+  "white_onion": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "white_potatoes": [
+   135,
+   151,
+   "vegetable"
+  ],
+  "white_squash": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "white_walnuts": [
+   9,
+   23,
+   "nuts_dried"
+  ],
+  "wild_twist_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "winesap_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "winter_melon_all_sizes": [
+   12,
+   79,
+   "fruit"
+  ],
+  "winter_nelis_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "wonderful_seedless_lemons": [
+   24,
+   79,
+   "fruit"
+  ],
+  "wood_ear_mushrooms": [
+   76,
+   151,
+   "vegetable"
+  ],
+  "worcester_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "xenia_pears": [
+   67,
+   79,
+   "fruit"
+  ],
+  "xpelon": [
+   97,
+   151,
+   "vegetable"
+  ],
+  "yellow_bell_pepper": [
+   55,
+   151,
+   "vegetable"
+  ],
+  "yellow_brown_onions_bunch": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "yellow_jackfruit": [
+   60,
+   79,
+   "fruit"
+  ],
+  "yellow_onion": [
+   139,
+   151,
+   "vegetable"
+  ],
+  "yellow_regular_tomatoes": [
+   105,
+   151,
+   "vegetable"
+  ],
+  "yellow_seedless_watermelon": [
+   29,
+   79,
+   "fruit"
+  ],
+  "yellow_squash_crookneck": [
+   101,
+   151,
+   "vegetable"
+  ],
+  "yellow_squash_straightneck": [
+   101,
+   151,
+   "vegetable"
+  ],
+  "yellow_watermelon": [
+   29,
+   79,
+   "fruit"
+  ],
+  "yellow_zucchini": [
+   69,
+   151,
+   "vegetable"
+  ],
+  "york_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "yu_choy": [
+   17,
+   151,
+   "vegetable"
+  ],
+  "yuca_root_cassava": [
+   151,
+   151,
+   "vegetable"
+  ],
+  "yukon_gold_potatoes": [
+   130,
+   151,
+   "vegetable"
+  ],
+  "zingy_apples": [
+   73,
+   79,
+   "fruit"
+  ],
+  "zucchini": [
+   69,
+   151,
+   "vegetable"
+  ]
+ },
+ "plant": {
+  "abate_fetel_pears": 39,
+  "acorn_squash": 105,
+  "adora_seedless_grapes": 13,
+  "akane_apples": 22,
+  "alfalfa_sprouts": 93,
+  "alkmene_apples": 22,
+  "almonds": 6,
+  "ambrosia_apples": 22,
+  "anaheim_pepper": 68,
+  "anise": 83,
+  "anjou_pears": 45,
+  "anjou_pears_red": 45,
+  "apple_bananas_manzano": 50,
+  "apple_rings_dried": 9,
+  "apples_antares": 22,
+  "apples_baldwin": 22,
+  "apples_cn121": 22,
+  "apples_dalinette": 22,
+  "apples_greening_ri": 22,
+  "apples_haralson": 22,
+  "apples_liberty": 22,
+  "apples_macoun": 22,
+  "apples_melrose": 22,
+  "apples_northern_spy": 22,
+  "apples_orleans": 22,
+  "apples_rosinette": 22,
+  "apples_scilate_envy": 22,
+  "apples_wurtwinning_bloss": 22,
+  "apricots": 36,
+  "apricots_dried": 8,
+  "apriums": 36,
+  "arra_thirty_grapes": 13,
+  "arra_thirtytwo_grapes": 13,
+  "arra_twentyeight_grapes": 13,
+  "arra_twentyseven_grapes": 13,
+  "artichoke": 72,
+  "artichokes_baby_cocktail": 72,
+  "artichokes_purple": 72,
+  "artichokes_rouge_salambo": 72,
+  "arugula": 31,
+  "asian_nashi_pears_brown": 39,
+  "asian_nashi_pears_white": 39,
+  "asian_pears": 39,
+  "asparagus_green": 73,
+  "asparagus_green_bunch": 73,
+  "asparagus_purple": 73,
+  "asparagus_purple_bunch": 73,
+  "asparagus_tips": 73,
+  "asparagus_white": 73,
+  "asparagus_white_bunch": 73,
+  "aura_apples": 22,
+  "aurora_apples": 22,
+  "aurora_southern_rose_apples": 22,
+  "autumncrisp_grapes": 13,
+  "avocado_green": 59,
+  "avocado_hass": 52,
+  "avocados_cocktail_seedless": 52,
+  "avocados_pinkerton": 52,
+  "babaco": 60,
+  "baby_bananas": 50,
+  "baby_cactus_leaves": 103,
+  "baby_gai_choy": 1,
+  "baby_spinach": 1,
+  "banana_pepper": 99,
+  "banana_squash": 31,
+  "bananas": 50,
+  "bananas_burro": 50,
+  "bananas_dominique": 50,
+  "bartlett_pears": 39,
+  "bartlett_pears_red": 39,
+  "basil": 17,
+  "basil_opal": 17,
+  "basil_sweet": 17,
+  "bay_leaves": 44,
+  "bean_sprouts_mung": 108,
+  "beans_chinese_long_snake": 104,
+  "beans_fava_broad": 58,
+  "beans_lima": 111,
+  "beans_pole_runner_stick": 104,
+  "beans_purple_hull": 40,
+  "beans_shell": 111,
+  "beans_wax_yellow": 104,
+  "beefsteak_tomatoes": 36,
+  "beet_greens": 28,
+  "belchard_chantecler_apples": 22,
+  "belgian_endive": 91,
+  "belgian_endive_red": 91,
+  "belgica_apples": 22,
+  "bell_pepper_brown": 63,
+  "bell_pepper_white": 95,
+  "belle_du_jumet_pear": 39,
+  "bertanne_golden_russet_apples": 31,
+  "beurre_hardy_pears": 39,
+  "black_currants": 4,
+  "black_grapes_seeded": 13,
+  "black_grapes_seedless": 13,
+  "black_plumcot": 9,
+  "black_raspberries": 12,
+  "black_velvet_apricot": 36,
+  "black_walnuts": 3,
+  "blackberries": 5,
+  "blackeyed_peas": 40,
+  "blood_oranges": 32,
+  "blue_black_seeded_grapes": 13,
+  "blueberries": 3,
+  "boiling_onions": 68,
+  "bok_choy": 50,
+  "bok_choy_small_baby": 50,
+  "bon_rouge_pears": 39,
+  "boniato": 17,
+  "bosc_pears": 39,
+  "boskoop_apples": 22,
+  "boston_lettuce_red": 36,
+  "boysenberries": 56,
+  "braeburn_apples": 22,
+  "broccoli": 61,
+  "broccoli_baby": 61,
+  "broccoli_rabe_chinese_broccoli": 58,
+  "brussels_sprouts": 25,
+  "brussels_sprouts_stalk": 25,
+  "buttercup_squash": 105,
+  "butterkin_squash": 105,
+  "butternut_squash": 31,
+  "cabbage_savoy_green": 78,
+  "cabbage_savoy_red": 17,
+  "cabbage_summer_pointed": 78,
+  "cactus_leaves": 103,
+  "cactus_pear": 51,
+  "calabaza_squash": 105,
+  "california_sweet_onion": 87,
+  "calypso_mango_all_sizes": 44,
+  "cameo_apples": 22,
+  "canary_melon": 25,
+  "cantaloupe": 25,
+  "cantaloupe_muskmelon": 25,
+  "cantared_apples": 22,
+  "cape_rose_pears": 39,
+  "cara_cara_navel_oranges": 32,
+  "carnival_squash": 105,
+  "carrots_baby": 1,
+  "carrots_bunch": 1,
+  "carrots_french": 1,
+  "carrots_loose": 1,
+  "carrots_purple_red_beta_sweet": 1,
+  "carrots_sticks": 1,
+  "cashews": 18,
+  "cauliflower": 83,
+  "cauliflower_baby": 83,
+  "cauliflower_green": 83,
+  "cauliflower_purple": 83,
+  "cauliflower_romanesco": 83,
+  "celery": 95,
+  "celery_hearts": 95,
+  "celery_loose_stalk": 95,
+  "celery_root_celeriac": 107,
+  "celery_root_with_leaves": 107,
+  "champagne_grapes": 13,
+  "charentais_melon": 25,
+  "charles_ross_apples": 22,
+  "chasselas_grapes": 13,
+  "cherries_hr87_timberline": 20,
+  "cherries_rl100_audra_rose": 20,
+  "cherry_tomatoes": 36,
+  "chervil": 1,
+  "chickpeas_fresh": 111,
+  "chili_pepper_dried": 99,
+  "chili_peppers_yellow": 89,
+  "chinese_yali_pears": 39,
+  "chives": 41,
+  "choy_sum": 50,
+  "choy_sum_baby": 50,
+  "cilantro": 33,
+  "cinnabar_melon": 25,
+  "civg198_apples": 22,
+  "civni_apples": 22,
+  "clara_friis_pears": 39,
+  "cocktail_tomatoes_on_vine": 36,
+  "coconut_husked": 6,
+  "coconut_in_husk": 6,
+  "collard_greens": 24,
+  "comice_pears": 39,
+  "concord_grapes": 13,
+  "concorde_pears": 39,
+  "conference_pears": 39,
+  "coop_43_apples": 22,
+  "corn_indian_strawberry": 61,
+  "corn_sweet_baby": 61,
+  "corn_sweet_bi_color": 61,
+  "corn_white_trimmed": 61,
+  "corn_yellow_trimmed": 92,
+  "cortland_apples": 22,
+  "cosmic_crisp_apples": 22,
+  "cox_orange_pippin_apples": 22,
+  "crab_apples": 22,
+  "cranberries": 1,
+  "crenshaw_melon": 25,
+  "crimson_delight_sunrise_magic_apples": 22,
+  "crimson_grapes": 13,
+  "cripps_red_apples": 13,
+  "cripps_red_sundowner_apples": 13,
+  "crispin_mutsu_apples": 22,
+  "criterion_apples": 22,
+  "crown_prince_squash": 105,
+  "cubanelle_pepper": 95,
+  "currants_red": 8,
+  "dancy_tangerines": 37,
+  "dandelion_greens": 1,
+  "dates_dried": 15,
+  "dates_fresh": 15,
+  "dates_medjool": 15,
+  "dazzle_apples": 22,
+  "dekopon_tangerine": 37,
+  "delblush_tentation_apples": 22,
+  "delicata_squash": 105,
+  "delta_seedless_oranges": 32,
+  "dessert_apples": 22,
+  "destivale_apples": 22,
+  "dill": 28,
+  "dill_baby": 28,
+  "dill_pickling": 28,
+  "discovery_apples": 22,
+  "dragon_fruit_red": 51,
+  "dried_figs": 12,
+  "dried_tomatoes": 1,
+  "durondeau_pears": 39,
+  "dutch_white_cabbage": 78,
+  "early_apples": 22,
+  "eggplant": 34,
+  "eggplant_baby": 34,
+  "eggplant_baby_white": 34,
+  "eggplant_chinese": 34,
+  "eggplant_japanese": 34,
+  "eggplant_thai": 34,
+  "eggplant_white": 34,
+  "ellendale_tangerine": 37,
+  "elongated_green_pepper": 95,
+  "elongated_orange_pepper": 109,
+  "elongated_red_pepper": 63,
+  "elongated_white_pepper": 95,
+  "elongated_yellow_pepper": 109,
+  "elstar_apples": 22,
+  "emmons_apples": 22,
+  "empire_apples": 22,
+  "endive_chicory": 73,
+  "enjoya_stripy_bell_peppers_all_sizes": 63,
+  "escarole_batavian_chicory_green": 73,
+  "escarole_red": 73,
+  "evelina_apples": 22,
+  "evercrisp_apples": 22,
+  "fairchild_tangerine": 37,
+  "fall_glo_tangerines": 37,
+  "fennel_anise": 83,
+  "fennel_leaves": 28,
+  "fiddlehead_ferns": 53,
+  "fiesta_apples_all_sizes": 22,
+  "figs_black": 47,
+  "figs_brown": 47,
+  "figs_white_green": 47,
+  "filberts": 1,
+  "fine_beans": 87,
+  "fireside_apples": 22,
+  "flamingo_pears": 39,
+  "flat_peaches_white_saturn_donut": 33,
+  "flat_yellow_nectarine": 46,
+  "foo_qua_bitter_melon": 97,
+  "forelle_pears": 39,
+  "fragrant_pears": 39,
+  "francis_mango": 44,
+  "french_afternoon_melon": 25,
+  "french_breakfast_melon": 25,
+  "french_pears": 39,
+  "frisee": 73,
+  "fuji_apples": 33,
+  "fuji_brak_apples": 33,
+  "gai_choy": 1,
+  "gai_lan": 58,
+  "gala_apples": 26,
+  "galangal_root": 60,
+  "galia_melon": 25,
+  "garlic": 1,
+  "garlic_chives_all_sizes": 1,
+  "garlic_elephant": 1,
+  "garlic_fresh_leaves": 1,
+  "garlic_one_clove_types": 1,
+  "garlic_regular_smoked": 1,
+  "garlic_string": 1,
+  "gem_avocados": 52,
+  "gem_squash": 105,
+  "giga_apples": 22,
+  "ginger_gold_apples": 22,
+  "ginger_root": 60,
+  "gloster_apples": 22,
+  "golden_delicious_apples": 31,
+  "golden_delicious_blush_apples": 31,
+  "golden_delicious_squash": 105,
+  "golden_kiwifruit": 54,
+  "golden_nugget_squash": 105,
+  "golden_raspberries": 12,
+  "gooseberries": 27,
+  "granny_smith_apples": 13,
+  "granny_smith_red_apples": 13,
+  "grape_teardrop_tomatoes": 36,
+  "grapefruit_deep_red": 27,
+  "grapefruit_ruby_red": 27,
+  "grapefruit_ruby_red_pink": 27,
+  "grapefruit_untreated": 27,
+  "grapefruit_white": 27,
+  "grapes_ardthirtysix_arra_cherry_crush": 13,
+  "grapes_fantasy_marroo": 13,
+  "grapes_muscat_de_hambourg": 13,
+  "grapes_red_seeded": 13,
+  "grapes_red_seedless": 13,
+  "grapes_white_green_seeded": 13,
+  "grapes_white_green_seedless": 13,
+  "gravenstein_apples": 22,
+  "gravenstein_red_apples": 13,
+  "green_bananas": 50,
+  "green_beans": 87,
+  "green_bell_pepper": 95,
+  "green_cabbage": 78,
+  "green_chili_pepper": 70,
+  "green_dragon_apple": 22,
+  "green_grapes_seedless": 13,
+  "green_leaf_lettuce": 26,
+  "green_onions_scallions": 63,
+  "green_pears_hw624": 39,
+  "green_peas": 41,
+  "green_plumcot": 9,
+  "guava": 6,
+  "habanero_pepper": 68,
+  "hami_melon": 25,
+  "heirloom_tomatoes": 36,
+  "helda_flat_beans": 104,
+  "heritage_reinette_varieties_apples": 22,
+  "holstein_apples": 22,
+  "homli_fruit": 22,
+  "honey_green_melon": 25,
+  "honey_tangerines": 37,
+  "honeycrisp_apples": 22,
+  "honeymoon_apples": 22,
+  "horseradish_root": 56,
+  "hot_mixed_peppers": 73,
+  "huaguan_autumn_glory_apples": 22,
+  "hubbard_squash": 90,
+  "hungarian_hot_pepper": 89,
+  "hungarian_wax_pepper": 89,
+  "hunnyz_apples": 22,
+  "iceberg_lettuce": 94,
+  "idared_apples": 22,
+  "ifg_core_black_seedless_grapes": 13,
+  "ifg_core_green_seedless_grapes": 13,
+  "ifg_core_red_seedless_grapes": 13,
+  "ifg_novelty_black_seedless_grapes": 13,
+  "ifg_novelty_green_seedless_cotton_candy_grapes": 13,
+  "ifg_novelty_red_seedless_grapes": 13,
+  "ifored_r_series_apples": 22,
+  "ifored_y_series_apples": 22,
+  "ingrid_marie_apples": 22,
+  "italia_seeded_grapes": 13,
+  "italian_prune_plums": 9,
+  "jackfruit": 53,
+  "jalapeno_pepper": 68,
+  "jamaican_tangor_tangerine": 37,
+  "japanese_red_peppers": 63,
+  "jazz_apples": 22,
+  "jonagold_apples": 22,
+  "jonamac_apples": 22,
+  "jonathan_apples": 22,
+  "juice_oranges": 32,
+  "juici_apples": 22,
+  "jupiter_grapes": 13,
+  "kabocha_squash": 105,
+  "kale_curly": 16,
+  "kale_red": 16,
+  "kale_sprouts": 16,
+  "karma_apples": 22,
+  "key_limes": 18,
+  "king_royal_pears": 39,
+  "kinnow_mandarins": 37,
+  "kiwifruit": 54,
+  "kohlrabi": 65,
+  "kohlrabi_purple_red": 65,
+  "korean_melon": 25,
+  "kumquats": 11,
+  "lady_apples": 22,
+  "lady_williams_apples_all_sizes": 22,
+  "laxtons_fortune_apples": 22,
+  "leeks": 44,
+  "leeks_baby": 44,
+  "leeks_baby_bunch": 44,
+  "leeks_regular_bunch": 44,
+  "lemonade_apples": 22,
+  "lemongrass": 50,
+  "lemons": 13,
+  "lemons_untreated": 13,
+  "lettuce_bibb_flat_round": 36,
+  "lettuce_boston_butter": 36,
+  "lettuce_catalogna": 1,
+  "lettuce_hydroponic": 36,
+  "lettuce_lollo_bionda": 36,
+  "lettuce_lollo_rossa": 36,
+  "lettuce_mignonette": 36,
+  "lettuce_mixed_small_leaf_salad": 26,
+  "lettuce_oak_leaf_green": 26,
+  "lima_oranges": 32,
+  "limequats": 11,
+  "limes": 18,
+  "lochbuie_apples": 22,
+  "loganberries": 57,
+  "lolipop_apples": 22,
+  "long_hot_pepper_green": 70,
+  "long_hot_red_peppers": 73,
+  "lord_lambourne_apples": 22,
+  "lotus_root": 110,
+  "lucyglo_apples": 22,
+  "lucyrose_apples": 22,
+  "ludacrisp_apples": 22,
+  "madrona": 6,
+  "magic_star_apples": 22,
+  "mamey": 49,
+  "mango_green": 44,
+  "mango_kensington_pride": 44,
+  "mango_r2e2": 44,
+  "mango_ripe_ready_to_eat": 44,
+  "mango_yellow": 44,
+  "mangoes_red": 44,
+  "mangosteen": 35,
+  "mariri_red_apples": 13,
+  "marjoram": 44,
+  "maui_onion": 87,
+  "mayan_melon": 25,
+  "mcintosh_apples": 22,
+  "melogold_grapefruit": 27,
+  "melon_glasshouse_netted": 25,
+  "melon_ogen": 25,
+  "meridol_papaya": 22,
+  "meyer_lemons": 13,
+  "michaelmas_red_apples": 13,
+  "mickey_lee_watermelon": 9,
+  "midknight_orange": 32,
+  "midnight_beauty_grapes": 13,
+  "migo_pears": 39,
+  "milwa_apples": 22,
+  "mini_watermelon": 9,
+  "minneola_tangelos": 37,
+  "minnewashta_zestar_apples": 22,
+  "mint": 41,
+  "mixed_nuts": 3,
+  "morita_chili_peppers": 73,
+  "musk_melon": 25,
+  "mustard_greens": 1,
+  "napa_cabbage": 78,
+  "navel_oranges": 32,
+  "nectarine_nectavigne_red_flesh": 46,
+  "nectarines_white": 46,
+  "nectarines_yellow": 46,
+  "negro_peppers": 99,
+  "new_mexico_pepper": 68,
+  "new_zealand_spinach": 73,
+  "nicogreen_apples": 22,
+  "nicoter_apples": 22,
+  "noble_juicy_crunch_mandarins": 37,
+  "oak_leaf_lettuce": 26,
+  "okra_chinese": 73,
+  "okra_red": 73,
+  "okra_regular_green": 73,
+  "ong_choy": 112,
+  "onions_bulb": 68,
+  "onions_pickling_white": 68,
+  "onions_sweet_red_italian_flat": 87,
+  "opal_apples": 22,
+  "orange_bell_pepper": 109,
+  "orange_cauliflower": 83,
+  "orange_cherry_tomatoes_all_sizes": 114,
+  "orange_flesh_cantaline_melon": 25,
+  "orange_tree_leaf": 1,
+  "oranges_m4_dulce_navels": 32,
+  "oranges_maltaise": 32,
+  "oranges_navelate": 32,
+  "oranges_navelina": 32,
+  "oranges_pera": 32,
+  "oranges_salustiana": 32,
+  "oranges_shamouti": 32,
+  "oranges_untreated": 32,
+  "oregano": 44,
+  "oro_blanco_sweetie_grapefruit": 27,
+  "pacific_rose_apples": 22,
+  "packham_pears": 39,
+  "papalo": 33,
+  "papaya_cooking_mexican": 22,
+  "papaya_regular": 22,
+  "papaya_solo_sunrise": 22,
+  "parsley_curly": 1,
+  "parsley_italian_flat_leaf": 1,
+  "pasilla_pepper_green": 70,
+  "pasilla_pod_peppers": 99,
+  "pasilla_red_peppers": 73,
+  "passion_fire_grapes": 13,
+  "passion_fruit_curuba": 38,
+  "passion_fruit_granadilla": 38,
+  "passion_fruit_granadilla_yellow": 38,
+  "passion_fruit_purple": 38,
+  "paulared_apples": 22,
+  "pazazz_apples": 22,
+  "peaches_flat_yellow_flesh": 33,
+  "peaches_indian": 33,
+  "peaches_red_flesh": 33,
+  "peaches_white_flesh": 33,
+  "peaches_yellow_flesh": 33,
+  "peanuts": 7,
+  "pearl_onions": 68,
+  "pears_alexander_lucas": 39,
+  "pears_angelys": 39,
+  "pears_carmen": 39,
+  "pears_general_leclerc": 39,
+  "pears_guyot": 39,
+  "pears_harovin_sundown": 39,
+  "pears_josephine": 39,
+  "pears_louise_bonne": 39,
+  "pears_passe_crassane": 39,
+  "pears_rocha": 39,
+  "pears_rosemarie": 39,
+  "pears_santa_maria": 39,
+  "pears_starkrimson": 39,
+  "pears_taylors_gold": 39,
+  "pears_triumph_de_vienne": 39,
+  "pecans": 1,
+  "peppermint_mint": 41,
+  "persian_melon": 25,
+  "persimmon": 35,
+  "persimmon_american_regular": 55,
+  "pimiento_pepper": 63,
+  "pine_nuts": 14,
+  "pink_lady_apples": 22,
+  "pink_porcelain_doll_pumpkin": 17,
+  "pinole_peppers": 73,
+  "pinova_apple": 22,
+  "pippin_apples": 22,
+  "pistachios": 3,
+  "pitahaya_red_flesh_fire_dragons": 51,
+  "pitahaya_yellow": 51,
+  "plumac_apples": 22,
+  "plumcot": 9,
+  "plums_black": 9,
+  "plums_green": 9,
+  "plums_purple": 9,
+  "plums_red": 9,
+  "plums_tree_ripened": 9,
+  "plums_yellow": 9,
+  "poblano_pepper": 68,
+  "polk_greens": 1,
+  "potato_purple": 114,
+  "prema17_apples": 22,
+  "prema280_apples": 22,
+  "president_plums_all_sizes": 9,
+  "prince_melon": 25,
+  "prunes": 11,
+  "prunes_fresh": 9,
+  "pummelo_red": 27,
+  "pummelo_white": 27,
+  "pumpkin": 17,
+  "pumpkin_jumbo": 17,
+  "pumpkin_mini": 17,
+  "pumpkin_pie": 17,
+  "pumpkin_vine": 113,
+  "pumpkin_white": 17,
+  "pumpkin_white_mini": 17,
+  "purple_bell_pepper": 95,
+  "purple_herb": 17,
+  "qtee_pears": 39,
+  "quince": 58,
+  "rabbit_herb": 1,
+  "radicchio": 17,
+  "radicchio_castelfranco": 17,
+  "radicchio_treviso": 17,
+  "radish_black": 36,
+  "radish_bunched_white": 36,
+  "radish_italian_red": 36,
+  "radish_red": 36,
+  "radish_white_icicle": 36,
+  "radishes_red_bunch": 36,
+  "rainier_cherries": 20,
+  "raisins_golden": 13,
+  "rave_first_kiss_apples": 22,
+  "red_apricots": 36,
+  "red_bananas": 50,
+  "red_bell_pepper": 63,
+  "red_black_cherries": 20,
+  "red_cabbage": 17,
+  "red_cheese_peppers": 63,
+  "red_delicious_apples": 13,
+  "red_finger_peppers": 63,
+  "red_globe_grapes": 13,
+  "red_jonaprince_apples_all_sizes": 13,
+  "red_kuri_squash": 105,
+  "red_leaf_lettuce": 26,
+  "red_onion": 68,
+  "red_onions_bunch": 63,
+  "red_pears": 45,
+  "red_plumcot": 9,
+  "red_raspberries": 12,
+  "redfield_apples": 13,
+  "redpop_apples": 22,
+  "regent_apples": 22,
+  "reine_des_reinettes_apples": 22,
+  "rhubarb_bunch": 56,
+  "rhubarb_regular": 56,
+  "ripe_avocados": 52,
+  "riverbelle_apples": 22,
+  "roasted_peanuts": 15,
+  "roma_tomatoes": 36,
+  "roma_tomatoes_on_the_vine": 36,
+  "roma_tomatoes_on_vine": 36,
+  "romaine_lettuce": 22,
+  "romaine_lettuce_red": 22,
+  "rome_apples": 22,
+  "rosemary": 66,
+  "royal_gala_apples": 26,
+  "royal_mandarin": 37,
+  "rubinette_apples": 22,
+  "rubyfrost_apple": 22,
+  "russet_apples": 22,
+  "rutabaga": 56,
+  "sable_seedless_grapes": 13,
+  "sacred_pepper_leaf": 17,
+  "saffron_sweet_potato": 17,
+  "sage": 66,
+  "sapote_black": 35,
+  "sapote_white": 49,
+  "saskatoon_berries": 1,
+  "saticoy_melon": 25,
+  "satsuma_mandarins": 37,
+  "satsuma_tangerine": 37,
+  "satsuma_tangerine_clauselina": 37,
+  "savory": 44,
+  "scallopini_squash": 52,
+  "scarlotta_seedless_grapes": 13,
+  "sciearly_apples": 22,
+  "scilate_apples": 22,
+  "scired_apples": 22,
+  "seckel_pears": 39,
+  "seedless_lemons": 13,
+  "serrano_pepper": 78,
+  "seville_oranges": 32,
+  "shallots": 83,
+  "shanghai_bok_choy": 50,
+  "sharlin_melon": 25,
+  "shinano_gold_yello_apples": 22,
+  "shiny_red_persimmon_all_sizes": 35,
+  "skylar_rae_cherries": 20,
+  "snapdragon_apple": 22,
+  "snow_peas": 70,
+  "sommerfeld_apples": 22,
+  "sonya_apples": 22,
+  "sorrel": 1,
+  "southern_snap_apples": 22,
+  "spanish_tendral_melon": 25,
+  "spartan_apples": 22,
+  "spinach_bunch": 1,
+  "spring_cabbage": 78,
+  "sprite_melon": 25,
+  "squash_acorn_baby": 105,
+  "squash_acorn_golden": 105,
+  "squash_acorn_swan_white_table_queen": 105,
+  "squash_australian_blue": 105,
+  "st_edmunds_pippin_apples": 22,
+  "starfruit": 60,
+  "stayman_apples": 22,
+  "strawberries_250g": 18,
+  "strawberries_500g": 18,
+  "strawberries_bulk": 18,
+  "strawberries_bulk_3_pack_3_pints": 18,
+  "strawberries_long_stemmed": 18,
+  "strawberries_pint": 18,
+  "strawberries_quart": 18,
+  "sturmer_pippin_apples": 22,
+  "sugar_snap_peas": 70,
+  "sugarbee_apples": 22,
+  "sugrafiftyfour_novelty_seedless_grapes": 13,
+  "sugrafiftysix_green_seedless_grapes": 13,
+  "sugrafiftythree_red_seedless_grapes": 13,
+  "sugrafortynine_black_seedless_grapes": 13,
+  "sugraone_grapes": 13,
+  "summer_squash_patty_pan": 52,
+  "sunburst_tangerines": 37,
+  "sunburst_yellow_squash": 52,
+  "sunions_tearless_sweet_onions": 87,
+  "sunny_gold_yellow_mini_seedless_watermelon": 9,
+  "sweet_dumpling_squash": 105,
+  "sweet_mama_squash": 105,
+  "sweet_onion": 87,
+  "sweet_onions_all_sizes": 87,
+  "sweet_pixie_plums": 9,
+  "sweet_potato": 17,
+  "sweet_potatoes_golden": 17,
+  "sweet_potatoes_white": 17,
+  "sweet_potatoes_yam": 17,
+  "sweet_scarlet_grapes": 13,
+  "sweet_sensation_pears": 39,
+  "sweetango_apples": 22,
+  "sweetheart_tearless_red_onions": 87,
+  "sweeties_grapes": 13,
+  "swiss_chard_green": 1,
+  "swiss_chard_red": 1,
+  "swiss_gourmet_apples": 22,
+  "tabasco_pepper": 68,
+  "tamarillo_golden": 48,
+  "tamarillo_red": 48,
+  "tangelo": 37,
+  "tangelo_jamaican_ugli": 37,
+  "tangerines": 37,
+  "tangerines_honey_murcott": 37,
+  "tangerines_imperial": 37,
+  "tangerines_mandarins_tango_seedless": 37,
+  "tangerines_nova": 37,
+  "taro_root": 106,
+  "tarragon": 44,
+  "tasti_lee_tomatoes": 36,
+  "temple_oranges": 32,
+  "tessa_apples": 22,
+  "texas_mustard_greens": 1,
+  "texas_sweet_onion": 87,
+  "thomcord_grapes": 13,
+  "thyme": 44,
+  "tomatillos": 97,
+  "tomatoes_cherry_red_on_vine": 36,
+  "tomatoes_cocktail_red": 36,
+  "tomatoes_greenhouse": 36,
+  "tomatoes_native_home_grown": 36,
+  "tomatoes_on_the_vine": 36,
+  "tomatoes_regular": 36,
+  "tomatoes_regular_orange_on_vine": 114,
+  "tosca_pear": 39,
+  "tree_ripened_pears": 39,
+  "turban_squash": 105,
+  "turnip_baby": 35,
+  "turnip_bunch_banded": 35,
+  "turnip_greens": 1,
+  "turnip_white": 35,
+  "turnip_yellow": 35,
+  "turnips": 35,
+  "tuscan_kale": 16,
+  "valencia_oranges": 20,
+  "vegetable_marrow": 53,
+  "vidalia_onion": 87,
+  "vine_ripe_tomatoes": 36,
+  "virginia_gold_apples": 22,
+  "walla_walla_onion": 87,
+  "walnuts": 10,
+  "watercress": 22,
+  "watermelon_orange_seedless": 9,
+  "watermelon_red": 9,
+  "watermelon_red_small_seeds": 9,
+  "white_flesh_flat_nectarine": 46,
+  "white_flesh_nectarine": 46,
+  "white_onion": 68,
+  "white_squash": 53,
+  "white_walnuts": 10,
+  "wild_twist_apples": 22,
+  "winesap_apples": 22,
+  "winter_nelis_pears": 39,
+  "wonderful_seedless_lemons": 13,
+  "worcester_apples": 22,
+  "xenia_pears": 39,
+  "xpelon": 40,
+  "yellow_bell_pepper": 109,
+  "yellow_brown_onions_bunch": 68,
+  "yellow_jackfruit": 53,
+  "yellow_onion": 68,
+  "yellow_seedless_watermelon": 9,
+  "yellow_squash_crookneck": 102,
+  "yellow_squash_straightneck": 102,
+  "yellow_watermelon": 9,
+  "yellow_zucchini": 53,
+  "york_apples": 22,
+  "yu_choy": 50,
+  "yukon_gold_potatoes": 114,
+  "zingy_apples": 22,
+  "zucchini": 53
+ },
+ "plant_groups": {
+  "fruit": 60,
+  "vegetable": 115,
+  "nuts_dried": 18
+ }
+}

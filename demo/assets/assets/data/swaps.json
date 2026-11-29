@@ -1,0 +1,180 @@
+{
+ "rule": "same use group, Most Common, score +10 or more, own data, not borrowed, not from a general row shared by 10+ items, no two swaps on the same data; at most 2",
+ "swaps": {
+  "apple_rings_dried": [
+   {
+    "id": "apricots_dried",
+    "reason": "VitE"
+   }
+  ],
+  "black_forest_mushrooms": [
+   {
+    "id": "cremini_mushrooms",
+    "reason": "Cu"
+   }
+  ],
+  "casaba_melon": [
+   {
+    "id": "cantaloupe",
+    "reason": "VitA"
+   }
+  ],
+  "gold_honeydew_melon": [
+   {
+    "id": "cantaloupe",
+    "reason": "VitC"
+   }
+  ],
+  "honeydew_melon": [
+   {
+    "id": "cantaloupe",
+    "reason": "VitC"
+   }
+  ],
+  "hubbard_squash": [
+   {
+    "id": "butternut_squash",
+    "reason": "VitA"
+   }
+  ],
+  "iceberg_lettuce": [
+   {
+    "id": "baby_spinach",
+    "reason": "VitK"
+   },
+   {
+    "id": "romaine_lettuce",
+    "reason": "VitK"
+   }
+  ],
+  "lettuce_mache": [
+   {
+    "id": "baby_spinach",
+    "reason": "VitK"
+   }
+  ],
+  "oyster_mushrooms": [
+   {
+    "id": "cremini_mushrooms",
+    "reason": "Se"
+   }
+  ],
+  "piel_de_sapo_melon": [
+   {
+    "id": "cantaloupe",
+    "reason": "VitC"
+   }
+  ],
+  "pineapple_dried": [
+   {
+    "id": "apricots_dried",
+    "reason": "VitE"
+   }
+  ],
+  "potato_creamer_red": [
+   {
+    "id": "sweet_potatoes_golden",
+    "reason": "VitA"
+   }
+  ],
+  "potato_creamer_white": [
+   {
+    "id": "sweet_potatoes_golden",
+    "reason": "VitA"
+   }
+  ],
+  "potato_long_white": [
+   {
+    "id": "sweet_potatoes_golden",
+    "reason": "VitA"
+   }
+  ],
+  "potato_purple": [
+   {
+    "id": "sweet_potatoes_golden",
+    "reason": "VitA"
+   }
+  ],
+  "raisins_black": [
+   {
+    "id": "apricots_dried",
+    "reason": "VitE"
+   }
+  ],
+  "raisins_golden": [
+   {
+    "id": "apricots_dried",
+    "reason": "VitE"
+   }
+  ],
+  "red_baking_potato": [
+   {
+    "id": "sweet_potatoes_golden",
+    "reason": "VitA"
+   }
+  ],
+  "red_potatoes": [
+   {
+    "id": "sweet_potatoes_golden",
+    "reason": "VitA"
+   }
+  ],
+  "russet_potatoes": [
+   {
+    "id": "sweet_potatoes_golden",
+    "reason": "VitA"
+   }
+  ],
+  "santa_claus_melon": [
+   {
+    "id": "cantaloupe",
+    "reason": "VitC"
+   }
+  ],
+  "shiitake_mushrooms": [
+   {
+    "id": "cremini_mushrooms",
+    "reason": "Cu"
+   }
+  ],
+  "squash_cucuzza": [
+   {
+    "id": "zucchini",
+    "reason": "VitC"
+   },
+   {
+    "id": "yellow_squash_crookneck",
+    "reason": "VitC"
+   }
+  ],
+  "squash_opo": [
+   {
+    "id": "zucchini",
+    "reason": "VitC"
+   },
+   {
+    "id": "yellow_squash_crookneck",
+    "reason": "VitC"
+   }
+  ],
+  "white_baking_potato": [
+   {
+    "id": "sweet_potatoes_golden",
+    "reason": "VitA"
+   }
+  ],
+  "white_potatoes": [
+   {
+    "id": "sweet_potatoes_golden",
+    "reason": "VitA"
+   }
+  ],
+  "yukon_gold_potatoes": [
+   {
+    "id": "sweet_potatoes_golden",
+    "reason": "VitA"
+   }
+  ]
+ },
+ "version": 1
+}

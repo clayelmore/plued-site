@@ -13,42 +13,43 @@
           "index": 0,
           "name": "Level 1",
           "concept_ids": [
-            "russet_potatoes",
             "bananas",
+            "russet_potatoes",
             "yellow_onion",
             "roma_tomatoes",
-            "fuji_apples",
-            "gala_apples",
-            "carrots_loose",
             "iceberg_lettuce",
-            "grapes_red_seedless",
+            "cucumber",
             "green_bell_pepper",
-            "red_bell_pepper",
-            "green_grapes_seedless"
+            "avocado_hass",
+            "limes",
+            "fuji_apples"
           ]
         },
         {
           "index": 1,
           "name": "Level 2",
           "concept_ids": [
+            "gala_apples",
+            "carrots_loose",
+            "grapes_red_seedless",
+            "red_bell_pepper",
+            "green_grapes_seedless",
             "vine_ripe_tomatoes",
             "watermelon_red",
-            "cucumber",
             "tomatoes_on_the_vine",
             "celery",
             "honeycrisp_apples",
-            "avocado_hass",
             "cantaloupe",
             "romaine_lettuce",
-            "broccoli",
-            "granny_smith_apples",
-            "green_onions_scallions"
+            "broccoli"
           ]
         },
         {
           "index": 2,
           "name": "Level 3",
           "concept_ids": [
+            "granny_smith_apples",
+            "green_onions_scallions",
             "navel_oranges",
             "yellow_bell_pepper",
             "peaches_yellow_flesh",
@@ -59,14 +60,14 @@
             "red_onion",
             "spinach_bunch",
             "pineapple",
-            "green_cabbage",
-            "red_black_cherries"
+            "green_cabbage"
           ]
         },
         {
           "index": 3,
           "name": "Level 4",
           "concept_ids": [
+            "red_black_cherries",
             "cherry_tomatoes",
             "jalapeno_pepper",
             "red_potatoes",
@@ -77,14 +78,14 @@
             "green_beans",
             "cremini_mushrooms",
             "golden_delicious_apples",
-            "mangoes_red",
-            "orange_bell_pepper"
+            "mangoes_red"
           ]
         },
         {
           "index": 4,
           "name": "Level 5",
           "concept_ids": [
+            "orange_bell_pepper",
             "pink_lady_apples",
             "plums_black",
             "plums_red",
@@ -95,14 +96,14 @@
             "butternut_squash",
             "cauliflower",
             "cilantro",
-            "honeydew_melon",
-            "poblano_pepper"
+            "honeydew_melon"
           ]
         },
         {
           "index": 5,
           "name": "Level 6",
           "concept_ids": [
+            "poblano_pepper",
             "portabella_mushrooms",
             "serrano_pepper",
             "anjou_pears",
@@ -113,21 +114,20 @@
             "eggplant",
             "ginger_root",
             "kiwifruit",
-            "mango_yellow",
-            "parsley_italian_flat_leaf"
+            "mango_yellow"
           ]
         },
         {
           "index": 6,
           "name": "Level 7",
           "concept_ids": [
+            "parsley_italian_flat_leaf",
             "yellow_squash_crookneck",
             "sweet_potatoes_golden",
             "sweet_potatoes_white",
             "sweet_potatoes_yam",
             "basil",
             "key_limes",
-            "limes",
             "anaheim_pepper",
             "apricots",
             "beets_bunch",

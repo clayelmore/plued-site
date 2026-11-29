@@ -23,7 +23,7 @@
   <meta name="robots" content="noindex">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
-  <link rel="stylesheet" href="/assets/site.css?v=482e2028">
+  <link rel="stylesheet" href="/assets/site.css?v=fc095b51">
   <!-- No redirect here. The challenge rides after the # in this page's
        address, which a browser never sends to a server; this page hands it
        to the browser demo only when the player taps Play. -->
@@ -62,6 +62,7 @@
         play: 'See the board in your browser',
         copy: 'Copy link',
         copied: 'Copied',
+        copyFailed: 'Copy the address from the bar above',
         update: 'Have PLUed? Update to the newest version and the link opens in the app. Or copy the link and open it in PLUed under Stats, Challenges.',
         get: 'Get the app',
         empty: 'This link has no challenge in it.'
@@ -72,23 +73,31 @@
         play: 'Ver la tabla en el navegador',
         copy: 'Copiar enlace',
         copied: 'Copiado',
+        copyFailed: 'Copia la dirección de la barra de arriba',
         update: '¿Tienes PLUed? Actualízala a la versión más reciente y el enlace se abrirá en la app. O copia el enlace y ábrelo en PLUed, en Progreso, Retos.',
         get: 'Obtener la app',
         empty: 'Este enlace no trae ningún reto.'
       }
     };
 
-    // The browser demo shows a challenge's board from build 110 on. Its own
-    // version.json (same site, nothing from the link in the request) says
-    // which build is live; on any doubt the button stays hidden.
+    // The browser demo shows a challenge's board from build 110 on, and a
+    // version 2 link (it starts "2.", written from build 113 on) from build
+    // 113 on. Its own version.json (same site, nothing from the link in the
+    // request) says which build is live; on any doubt the button stays
+    // hidden.
     var MIN_DEMO_BUILD = 110;
-    function demoCanPlay(fetchFn) {
+    var MIN_DEMO_BUILD_V2 = 113;
+    function minBuildFor(payload) {
+      return String(payload).indexOf('2.') === 0 ? MIN_DEMO_BUILD_V2 : MIN_DEMO_BUILD;
+    }
+    function demoCanPlay(fetchFn, minBuild) {
+      var least = minBuild || MIN_DEMO_BUILD;
       try {
         return Promise.resolve(fetchFn('/demo/version.json', { cache: 'no-store' }))
           .then(function (res) { return res && res.ok ? res.json() : null; })
           .then(function (info) {
             var build = info ? parseInt(String(info.build_number), 10) : NaN;
-            return !isNaN(build) && build >= MIN_DEMO_BUILD;
+            return !isNaN(build) && build >= least;
           })
           .catch(function () { return false; });
       } catch (e) {
@@ -116,7 +125,7 @@
       el('challenge-play').hidden = true;
       el('challenge-empty').hidden = false;
     } else {
-      demoCanPlay(window.fetch ? window.fetch.bind(window) : function () { throw new Error('no fetch'); })
+      demoCanPlay(window.fetch ? window.fetch.bind(window) : function () { throw new Error('no fetch'); }, minBuildFor(payload))
         .then(function (ok) { el('challenge-play').hidden = !ok; });
     }
 
@@ -124,7 +133,9 @@
       if (!payload) return;
       // The demo reads the challenge from its own address after the #, or
       // from this tab's storage. Never from a query string.
-      try { sessionStorage.setItem('plued_challenge', payload); } catch (e) {}
+      try { sessionStorage.setItem('plued_challenge', payload); } catch (e) {
+        // Storage is off (private window): the address below still carries it.
+      }
       location.href = '/demo/?start=challenge#' + payload;
     });
 
@@ -133,12 +144,18 @@
       try {
         navigator.clipboard.writeText(location.href).then(function () {
           button.textContent = t.copied;
-        }, function () {});
-      } catch (e) {}
+        }, function () {
+          // The browser refused the copy: say where the link is.
+          button.textContent = t.copyFailed;
+        });
+      } catch (e) {
+        // No clipboard in this browser: say where the link is.
+        button.textContent = t.copyFailed;
+      }
     });
 
     // For the site check, which runs this script in Node with a stubbed page.
-    if (typeof window !== 'undefined') window.__pluedChallengePage = { demoCanPlay: demoCanPlay, lang: lang };
+    if (typeof window !== 'undefined') window.__pluedChallengePage = { demoCanPlay: demoCanPlay, minBuildFor: minBuildFor, lang: lang };
   })();
   </script>
 </body>
