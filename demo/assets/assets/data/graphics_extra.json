@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "note": "Graphics-only catalog entries: produce (Latin set 2026-09-14, Middle Eastern set 2026-10-06), and store items such as bakery (2026-10-05), with no global IFPS code (retailer-assigned at the store), pickable in the builder by name and alias, never taught as a PLU. desc is the render prompt and the picker search text. Hierba mora left this list on 2026-10-08: it is PLU 3483 (Solanum americanum on the live IFPS row), so the seed item purple_herb now uses hierba_mora.png, carries the entry's aliases, and its 'since' keeps the carried copies. A cacao pod joined on 2026-10-09 (a store sells it under its own number; the live IFPS list has no row for cacao or cocoa). Three joined on 2026-10-20 from the daily pack check: a Baladi cucumber (a store's own number; the live IFPS list has no Baladi row, its nearest is 4062 Green/Ridge/Short, already the plain Cucumber), walnuts in the shell (a store's own number; note the live IFPS list does carry 4943 Walnuts Regular, which the seed does not teach yet) and Montreal bagels (bakery). Walnuts in the shell left this list on 2026-10-21 (nuts-release): PLU 4943 Walnuts Regular is taught now, so the seed item walnuts uses walnuts_in_shell.png, carries the entry's English aliases (bare Nuez and Nueces stay off it: in Mexico plain nuez is the pecan; the Spanish table gives it nuez de Castilla and nuez con cáscara), and its since 101 keeps the carried copies. Three joined on 2026-11-08 from the daily pack check (owner: \"Yes, switch Gurke and add mini cucumbers\"; \"We're going to do that. Other items can be in there too. It works.\"): mini cucumbers (Edeka Jens 7136 \"Mini Gurke\"; the live IFPS list has no mini or snack cucumber row), and two store items that are not produce, a one-gallon water refill jug (Woodmans 100) and bulk candy (Woodmans 807). 28 bakery items joined on 2026-11-09 from the daily pack check, from a discount store's bake-off list (owner: \"Let's build the bakery pictures. Have them ready to roll if somebody has something in there.\"); the store sells them under its own numbers, so they carry no PLU. An empty bottle crate joined on 2026-11-10 (owner: \"Let's give them everything so everything has a picture.\"): the same store's row 2902 \"Träger leer\", the returnable crate a shopper brings back for the deposit; not produce, no PLU. 33 more bakery items joined on 2026-11-10 from Netto's bake-off list (owner: \"build the rest of Netto's bake-off\"), named from public Netto cashier card sets and Netto's own offer photos; the store sells them under its own numbers, so they carry no PLU. 17 more joined the same day from Netto's current flyers and its cake list (owner: \"11 current flyer items\", \"One chocolate muffin\", \"Six cakes\"). 15 more Netto items joined on 2026-11-10 (owner, asked what should happen with the items still left out: \"Draw all 15\"): best guesses from the product type, two from the name alone. Cut watermelon chunks joined on 2026-11-14 (owner: \"On my task pack, I have cut watermelon chunks.\"): a store's own number for cut fruit; the live IFPS list has no row for cut watermelon. Thirteen joined on 2026-11-16 from a store in northern Spain (owner: \"Make sure we have all the Christmas things they need.\" \"Including the seafood.\"): a polvorón, three Christmas sweets mixes (traditional, premium and mini; the store's \"SURTIDO MINI GRANEL\" is read as the mini mix, an uncertain reading), assorted sweet pastries, ham croquettes, squid strips (rabas), shrimp tails, a squid tube (pota), Argentine red shrimp (gambón) and gray clams, which are store items and not produce, plus fresh pochas beans and a pink tomato, which are produce; the store sells all thirteen under its own numbers, so they carry no PLU, and the live IFPS list was not queried again for pochas or a pink tomato in this unit.",
+  "version": 14,
+  "note": "Graphics-only catalog entries: produce (Latin set 2026-09-14, Middle Eastern set 2026-10-06), and store items such as bakery (2026-10-05), with no global IFPS code (retailer-assigned at the store), pickable in the builder by name and alias, never taught as a PLU. desc is the render prompt and the picker search text. Hierba mora left this list on 2026-10-08: it is PLU 3483 (Solanum americanum on the live IFPS row), so the seed item purple_herb now uses hierba_mora.png, carries the entry's aliases, and its 'since' keeps the carried copies. A cacao pod joined on 2026-10-09 (a store sells it under its own number; the live IFPS list has no row for cacao or cocoa). Three joined on 2026-10-20 from the daily pack check: a Baladi cucumber (a store's own number; the live IFPS list has no Baladi row, its nearest is 4062 Green/Ridge/Short, already the plain Cucumber), walnuts in the shell (a store's own number; note the live IFPS list does carry 4943 Walnuts Regular, which the seed does not teach yet) and Montreal bagels (bakery). Walnuts in the shell left this list on 2026-10-21 (nuts-release): PLU 4943 Walnuts Regular is taught now, so the seed item walnuts uses walnuts_in_shell.png, carries the entry's English aliases (bare Nuez and Nueces stay off it: in Mexico plain nuez is the pecan; the Spanish table gives it nuez de Castilla and nuez con cáscara), and its since 101 keeps the carried copies. Three joined on 2026-11-08 from the daily pack check (owner: \"Yes, switch Gurke and add mini cucumbers\"; \"We're going to do that. Other items can be in there too. It works.\"): mini cucumbers (Edeka Jens 7136 \"Mini Gurke\"; the live IFPS list has no mini or snack cucumber row), and two store items that are not produce, a one-gallon water refill jug (Woodmans 100) and bulk candy (Woodmans 807). 28 bakery items joined on 2026-11-09 from the daily pack check, from a discount store's bake-off list (owner: \"Let's build the bakery pictures. Have them ready to roll if somebody has something in there.\"); the store sells them under its own numbers, so they carry no PLU. An empty bottle crate joined on 2026-11-10 (owner: \"Let's give them everything so everything has a picture.\"): the same store's row 2902 \"Träger leer\", the returnable crate a shopper brings back for the deposit; not produce, no PLU. 33 more bakery items joined on 2026-11-10 from Netto's bake-off list (owner: \"build the rest of Netto's bake-off\"), named from public Netto cashier card sets and Netto's own offer photos; the store sells them under its own numbers, so they carry no PLU. 17 more joined the same day from Netto's current flyers and its cake list (owner: \"11 current flyer items\", \"One chocolate muffin\", \"Six cakes\"). 15 more Netto items joined on 2026-11-10 (owner, asked what should happen with the items still left out: \"Draw all 15\"): best guesses from the product type, two from the name alone. Cut watermelon chunks joined on 2026-11-14 (owner: \"On my task pack, I have cut watermelon chunks.\"): a store's own number for cut fruit; the live IFPS list has no row for cut watermelon. Thirteen joined on 2026-11-16 from a store in northern Spain (owner: \"Make sure we have all the Christmas things they need.\" \"Including the seafood.\"): a polvorón, three Christmas sweets mixes (traditional, premium and mini; the store's \"SURTIDO MINI GRANEL\" is read as the mini mix, an uncertain reading), assorted sweet pastries, ham croquettes, squid strips (rabas), shrimp tails, a squid tube (pota), Argentine red shrimp (gambón) and gray clams, which are store items and not produce, plus fresh pochas beans and a pink tomato, which are produce; the store sells all thirteen under its own numbers, so they carry no PLU, and the live IFPS list was not queried again for pochas or a pink tomato in this unit. Three joined on 2026-12-03 from the daily pack check, for a Canadian store's pack (no frills): fresh fenugreek leaves (the store's 59994 \"menthi leaf\", methi), an Indian bitter melon (4857 \"Indian Karela\"; 4857 is an IFPS retailer-assigned code, so no PLU is taught) and Indian eggplants (58007 \"Indian eggplants\", the small round purple baingan); all three are produce the store sells under its own numbers, so they carry no PLU. A bare \"Karela\" row now picks the Indian bitter melon (the Indian name of the Indian gourd); the Chinese foo qua keeps its seed alias karela for search.",
   "items": [
     {
       "id": "jocote",
@@ -2645,6 +2645,78 @@
       ],
       "desc": "A pink tomato (Spanish tomate rosa, the Rosa de Barbastro type) is one large flattened beefsteak-shaped tomato with soft irregular lobes around the stem end, dusty rose-pink thin skin, slightly matte, a little green-yellow at the shoulders and a small green calyx. Not bright red and not deeply pleated.",
       "since": 117
+    },
+    {
+      "id": "fenugreek_leaves",
+      "name": "Fenugreek Leaves",
+      "category": "vegetable",
+      "section": "Leafy Greens & Lettuce",
+      "image": "fenugreek_leaves.png",
+      "aliases": [
+        "Methi",
+        "Methi leaves",
+        "Methi leaf",
+        "Fresh methi",
+        "Methi bunch",
+        "Menthi",
+        "Menthi leaf",
+        "Menthi leaves",
+        "Methi bhaji",
+        "Fenugreek",
+        "Fenugreek leaf",
+        "Fenugreek greens",
+        "Fresh fenugreek",
+        "Hojas de fenogreco",
+        "Fenogreco fresco",
+        "Hojas de alholva",
+        "Alholva"
+      ],
+      "desc": "fresh fenugreek leaves (methi) sold as one bunch: many thin pale green stems rising from a cluster of fine white roots, topped with a dense mass of small bright green rounded leaves in groups of three, each leaflet oval and slightly toothed at the tip. Not cilantro (no lacy feathered leaves) and not watercress (no thick round glossy leaves).",
+      "since": 121
+    },
+    {
+      "id": "bitter_melon_indian",
+      "name": "Indian Bitter Melon",
+      "category": "vegetable",
+      "section": "Asian Vegetables",
+      "image": "bitter_melon_indian.png",
+      "aliases": [
+        "Karela",
+        "Karela Indian",
+        "Indian karela",
+        "Indian bitter gourd",
+        "Bitter gourd Indian",
+        "Bitter melon Indian",
+        "Hagalkai",
+        "Pavakkai",
+        "Kakarakaya",
+        "Melón amargo indio",
+        "Karela indio"
+      ],
+      "desc": "an indian bitter melon (karela) is one slender dark green gourd about 15 to 20 cm long, tapering to a point at both ends, its skin covered all over with sharp jagged ridges and small pointed spiky bumps, with a short green stem at one end. Darker, narrower and far spikier than the pale smooth-ridged chinese foo qua bitter melon.",
+      "since": 121
+    },
+    {
+      "id": "eggplant_indian",
+      "name": "Indian Eggplant",
+      "category": "vegetable",
+      "section": "Asian Vegetables",
+      "image": "eggplant_indian.png",
+      "aliases": [
+        "Indian eggplants",
+        "Indian brinjal",
+        "Brinjal",
+        "Brinjals",
+        "Baingan",
+        "Baigan",
+        "Eggplant Indian",
+        "Eggplants Indian",
+        "Berenjena india",
+        "Berenjenas indias",
+        "Berenjena hindú"
+      ],
+      "desc": "indian eggplants (baingan, brinjal) are little round to egg-shaped eggplants about 6 to 8 cm long, glossy deep violet-maroon with faint paler streaks, each with a spiky green calyx and a thick green stem; shown as a group of three. Rounder than the long thin japanese or chinese eggplant and far shorter than the black globe eggplant; not green and white like the thai eggplant.",
+      "since": 121
     }
   ]
 }

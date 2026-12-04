@@ -1,5 +1,5 @@
 {
-  "version": 38,
+  "version": 39,
   "items": [
     {
       "id": "abate_fetel_pears",
@@ -10201,6 +10201,42 @@
       "concept": "fennel_leaves"
     },
     {
+      "id": "fenugreek_leaves",
+      "plu": "",
+      "name": "Fenugreek Leaves",
+      "category": "vegetable",
+      "aliases": [
+        "Methi",
+        "Methi leaves",
+        "Methi leaf",
+        "Fresh methi",
+        "Methi bunch",
+        "Menthi",
+        "Menthi leaf",
+        "Menthi leaves",
+        "Methi bhaji",
+        "Fenugreek",
+        "Fenugreek leaf",
+        "Fenugreek greens",
+        "Fresh fenugreek",
+        "Hojas de fenogreco",
+        "Fenogreco fresco",
+        "Hojas de alholva",
+        "Alholva"
+      ],
+      "image": "fenugreek_leaves.png",
+      "desc": "fresh fenugreek leaves (methi) sold as one bunch: many thin pale green stems rising from a cluster of fine white roots, topped with a dense mass of small bright green rounded leaves in groups of three, each leaflet oval and slightly toothed at the tip. not cilantro (no lacy feathered leaves) and not watercress (no thick round glossy leaves).",
+      "section": "Leafy Greens & Lettuce",
+      "size": "",
+      "since": 121,
+      "search": {
+        "names": "",
+        "family": "",
+        "words": "Blatt Blätter feuille feuilles folha folhas foglia foglie liść liście",
+        "needs": "methi|methee|menthi|menthya|fenugreek|fenogreco|alholva"
+      }
+    },
+    {
       "id": "fiddlehead_ferns",
       "plu": "4606",
       "name": "Fiddlehead Ferns",
@@ -10603,7 +10639,8 @@
       "category": "vegetable",
       "aliases": [
         "bitter gourd",
-        "karela",
+        "Chinese bitter melon",
+        "Chinese bitter gourd",
         "Melón amargo (Foo Qua)",
         "pepino amargo",
         "melones"
@@ -10616,10 +10653,12 @@
         "es": "Melón amargo (Foo Qua)"
       },
       "search": {
-        "names": "Bittermelone|Bittergurke|Balsambirne|Bittermelonen|Bittergurken|margose|melon amer|momordique|concombre amer|concombres amers|melon amer chinois|melão-de-são-caetano|nigagori|zucca amara|pera di balsamo|melone amaro|przepękla ogórkowata|balsamka ogórkowata|gorzki melon|melon gorzki|karela",
+        "names": "Bittermelone|Bittergurke|Balsambirne|Bittermelonen|Bittergurken|margose|melon amer|momordique|concombre amer|concombres amers|melon amer chinois|melão-de-são-caetano|nigagori|zucca amara|pera di balsamo|melone amaro|przepękla ogórkowata|balsamka ogórkowata|gorzki melon|melon gorzki",
         "family": "",
         "words": "",
-        "es": "Melón amargo (Foo Qua)"
+        "es": "Melón amargo (Foo Qua)",
+        "phrases": "Chinese bitter melon|Chinese bitter gourd",
+        "defaults": "bitter melon|bitter melons|bitter gourd|bitter gourds|melon amer|melon amer chinois|concombre amer|melone amaro|gorzki melon|melon gorzki"
       },
       "concept": "foo_qua_bitter_melon"
     },
@@ -15291,6 +15330,38 @@
       }
     },
     {
+      "id": "bitter_melon_indian",
+      "plu": "",
+      "name": "Indian Bitter Melon",
+      "category": "vegetable",
+      "aliases": [
+        "Karela",
+        "Karela Indian",
+        "Indian karela",
+        "Indian bitter gourd",
+        "Bitter gourd Indian",
+        "Bitter melon Indian",
+        "Hagalkai",
+        "Pavakkai",
+        "Kakarakaya",
+        "Melón amargo indio",
+        "Karela indio"
+      ],
+      "image": "bitter_melon_indian.png",
+      "desc": "an indian bitter melon (karela) is one slender dark green gourd about 15 to 20 cm long, tapering to a point at both ends, its skin covered all over with sharp jagged ridges and small pointed spiky bumps, with a short green stem at one end. darker, narrower and far spikier than the pale smooth-ridged chinese foo qua bitter melon.",
+      "section": "Asian Vegetables",
+      "size": "",
+      "since": 121,
+      "search": {
+        "names": "karela",
+        "family": "Bittermelone|Bittergurke|Balsambirne|Bittermelonen|Bittergurken|margose|melon amer|momordique|concombre amer|concombres amers|melon amer chinois|melão-de-são-caetano|nigagori|zucca amara|pera di balsamo|melone amaro|przepękla ogórkowata|balsamka ogórkowata|gorzki melon|melon gorzki",
+        "words": "",
+        "phrases": "indian bitter melon|indian bitter melons|bitter melon indian|indian bitter gourd|indian bitter gourds|bitter gourd indian|melon amargo indio|melones amargos indios",
+        "defaults": "karela|karelas",
+        "needs": "karela|karelas|hagalkai|pavakkai|kakarakaya"
+      }
+    },
+    {
       "id": "corn_indian_decorative_large",
       "plu": "3085",
       "name": "Indian Decorative Corn - Large",
@@ -15348,6 +15419,37 @@
         "needs": "indian|indio|india|decorative|decorativo|decorativa|decorativos|decorativas|ornamental|ornamentales|flint|strawberry|fresa|popcorn|palomero|calico|painted|multicolor|multicolored|colored|red|purple|orange|blue|rojo|roja|morado|morada|azul|zier|ziermais|dekorativ|dekorative|dekorativer|dekoratives|bemalt|bemalte|décoratif|décorative|décoratifs|décoratives|decorativi|ornamentale|ornamentali|ozdobny|ozdobna|ozdobne|dekoracyjny|dekoracyjna|dekoracyjne"
       },
       "concept": "corn_indian_decorative_mini"
+    },
+    {
+      "id": "eggplant_indian",
+      "plu": "",
+      "name": "Indian Eggplant",
+      "category": "vegetable",
+      "aliases": [
+        "Indian eggplants",
+        "Indian brinjal",
+        "Brinjal",
+        "Brinjals",
+        "Baingan",
+        "Baigan",
+        "Eggplant Indian",
+        "Eggplants Indian",
+        "Berenjena india",
+        "Berenjenas indias",
+        "Berenjena hindú"
+      ],
+      "image": "eggplant_indian.png",
+      "desc": "indian eggplants (baingan, brinjal) are little round to egg-shaped eggplants about 6 to 8 cm long, glossy deep violet-maroon with faint paler streaks, each with a spiky green calyx and a thick green stem; shown as a group of three. rounder than the long thin japanese or chinese eggplant and far shorter than the black globe eggplant; not green and white like the thai eggplant.",
+      "section": "Asian Vegetables",
+      "size": "",
+      "since": 121,
+      "search": {
+        "names": "Aubergine|Auberginen|Melanzani|Eierfrucht|aubergines|berinjela|berinjelas|beringela|beringelas|melanzana|melanzane|bakłażan|bakłażany|oberżyna|oberżyny",
+        "family": "",
+        "words": "",
+        "phrases": "indian eggplant|indian eggplants|eggplant indian|eggplants indian|indian brinjal|indian brinjals|berenjena india|berenjenas indias",
+        "needs": "brinjal|brinjals|baingan|baigan"
+      }
     },
     {
       "id": "ingrid_marie_apples",
@@ -29764,6 +29866,7 @@
         "family": "",
         "words": "",
         "es": "Maíz indio fresa",
+        "defaults": "indian",
         "needs": "indian|indio|india|decorative|decorativo|decorativa|decorativos|decorativas|ornamental|ornamentales|flint|strawberry|fresa|popcorn|palomero|calico|painted|multicolor|multicolored|colored|red|purple|orange|blue|rojo|roja|morado|morada|azul|zier|ziermais|dekorativ|dekorative|dekorativer|dekoratives|bemalt|bemalte|décoratif|décorative|décoratifs|décoratives|decorativi|ornamentale|ornamentali|ozdobny|ozdobna|ozdobne|dekoracyjny|dekoracyjna|dekoracyjne"
       },
       "concept": "corn_indian_strawberry"

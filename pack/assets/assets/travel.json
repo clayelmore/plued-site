@@ -181,6 +181,21 @@
         "sha256": "1c9fa02e8dc89ab7ab27a7928594b1f74aeb108a1dde9578d0d63d2fc13105c6"
       }
     },
+    "bitter_melon_indian.png": {
+      "full": {
+        "bytes": 15379,
+        "path": "assets/travel/bitter_melon_indian.png",
+        "px": 256,
+        "sha256": "7fb639f72ce102ed6d165b62888481675e3cdce25a046a9f00359d080873c7ca"
+      },
+      "since": 121,
+      "small": {
+        "bytes": 7046,
+        "path": "assets/travel/small/bitter_melon_indian.png",
+        "px": 160,
+        "sha256": "ef43d4ce75d00f0fde071e3d6e16f98d93d41c53473221c1b64d319b326b0d80"
+      }
+    },
     "black_walnuts_in_shell.png": {
       "full": {
         "bytes": 43561,
@@ -676,6 +691,21 @@
         "sha256": "197059d097c6f53ede2d0e52cfb75d25d572ae608619a88977fe3ad7e8ccb960"
       }
     },
+    "eggplant_indian.png": {
+      "full": {
+        "bytes": 26372,
+        "path": "assets/travel/eggplant_indian.png",
+        "px": 256,
+        "sha256": "20a537a05b995fcd600e16ac64ba78e1e89a014058e9f804233ac5c71a141a92"
+      },
+      "since": 121,
+      "small": {
+        "bytes": 12221,
+        "path": "assets/travel/small/eggplant_indian.png",
+        "px": 160,
+        "sha256": "bd4d69f0fd17f848c58ede837f54c015a31176e2f743e0a85c2df7642ff1f72f"
+      }
+    },
     "empty_crate.png": {
       "full": {
         "bytes": 16389,
@@ -689,6 +719,21 @@
         "path": "assets/travel/small/empty_crate.png",
         "px": 160,
         "sha256": "85ee06839cc51f110949f5f4fd307023d2aa1066ada45823e16005cae59aad71"
+      }
+    },
+    "fenugreek_leaves.png": {
+      "full": {
+        "bytes": 34245,
+        "path": "assets/travel/fenugreek_leaves.png",
+        "px": 256,
+        "sha256": "31150b6d0ec82d5fd4a1492da65b7f4a49ce513e488aa040bfbbdcad1464d8da"
+      },
+      "since": 121,
+      "small": {
+        "bytes": 15116,
+        "path": "assets/travel/small/fenugreek_leaves.png",
+        "px": 160,
+        "sha256": "b5ee1f09ee98cd8939acbee15829716163654995a37609f04d71d0b34e9bee36"
       }
     },
     "filberts_in_shell.png": {
