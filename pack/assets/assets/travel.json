@@ -166,6 +166,51 @@
         "sha256": "3f53b7b45171d1352531779d30e6172ddc2606b6d8cf8f2246739f546b593f13"
       }
     },
+    "beans_black_dry.png": {
+      "full": {
+        "bytes": 20569,
+        "path": "assets/travel/beans_black_dry.png",
+        "px": 256,
+        "sha256": "4cfda8b4820101dd892a5a870bc7c7d30a665772164ce494cf69257b85a407ba"
+      },
+      "since": 122,
+      "small": {
+        "bytes": 9738,
+        "path": "assets/travel/small/beans_black_dry.png",
+        "px": 160,
+        "sha256": "870e2575c6cde61fe5f4c2d2f2f9aaeca163a7c97ac2886c6dadd72ccd219919"
+      }
+    },
+    "beans_peruvian_dry.png": {
+      "full": {
+        "bytes": 25556,
+        "path": "assets/travel/beans_peruvian_dry.png",
+        "px": 256,
+        "sha256": "ee4d8b31b34eb82900f35f4e9c74707c9cef8d7684cf503f004d42a7912a247d"
+      },
+      "since": 122,
+      "small": {
+        "bytes": 12398,
+        "path": "assets/travel/small/beans_peruvian_dry.png",
+        "px": 160,
+        "sha256": "11b00635672bb3c86f641a41733a6bff3315c4dbd470e8e0b26a34eb5c995d76"
+      }
+    },
+    "beans_pinto_dry.png": {
+      "full": {
+        "bytes": 33739,
+        "path": "assets/travel/beans_pinto_dry.png",
+        "px": 256,
+        "sha256": "020c24b08abebb15859d6f52f32e25813d60e4a794ba4ea9dd31dfc7c9b13374"
+      },
+      "since": 122,
+      "small": {
+        "bytes": 14272,
+        "path": "assets/travel/small/beans_pinto_dry.png",
+        "px": 160,
+        "sha256": "c678b20314eecbee09bc013d923e4039322c2061c07855a48adbfe6701198a38"
+      }
+    },
     "berliner.png": {
       "full": {
         "bytes": 25340,
@@ -1439,6 +1484,21 @@
         "path": "assets/travel/small/muffin_chocolate.png",
         "px": 160,
         "sha256": "7f1e1212f0188d622becd8f76e6697cdf87ec3d351f9c097ea64d0d2fb8ce04b"
+      }
+    },
+    "onion_mexican_green.png": {
+      "full": {
+        "bytes": 23848,
+        "path": "assets/travel/onion_mexican_green.png",
+        "px": 256,
+        "sha256": "42b5f66ca9c9061883364029d9bdfdb754ee454a7f983a2f050b3502e50a86a8"
+      },
+      "since": 122,
+      "small": {
+        "bytes": 11257,
+        "path": "assets/travel/small/onion_mexican_green.png",
+        "px": 160,
+        "sha256": "cd9a8611feee4c7c2c0e46dbfe2b139253b152df9689e1967c90d7187614534d"
       }
     },
     "party_sun_rolls.png": {

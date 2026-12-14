@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "note": "Graphics-only catalog entries: produce (Latin set 2026-09-14, Middle Eastern set 2026-10-06), and store items such as bakery (2026-10-05), with no global IFPS code (retailer-assigned at the store), pickable in the builder by name and alias, never taught as a PLU. desc is the render prompt and the picker search text. Hierba mora left this list on 2026-10-08: it is PLU 3483 (Solanum americanum on the live IFPS row), so the seed item purple_herb now uses hierba_mora.png, carries the entry's aliases, and its 'since' keeps the carried copies. A cacao pod joined on 2026-10-09 (a store sells it under its own number; the live IFPS list has no row for cacao or cocoa). Three joined on 2026-10-20 from the daily pack check: a Baladi cucumber (a store's own number; the live IFPS list has no Baladi row, its nearest is 4062 Green/Ridge/Short, already the plain Cucumber), walnuts in the shell (a store's own number; note the live IFPS list does carry 4943 Walnuts Regular, which the seed does not teach yet) and Montreal bagels (bakery). Walnuts in the shell left this list on 2026-10-21 (nuts-release): PLU 4943 Walnuts Regular is taught now, so the seed item walnuts uses walnuts_in_shell.png, carries the entry's English aliases (bare Nuez and Nueces stay off it: in Mexico plain nuez is the pecan; the Spanish table gives it nuez de Castilla and nuez con cáscara), and its since 101 keeps the carried copies. Three joined on 2026-11-08 from the daily pack check (owner: \"Yes, switch Gurke and add mini cucumbers\"; \"We're going to do that. Other items can be in there too. It works.\"): mini cucumbers (Edeka Jens 7136 \"Mini Gurke\"; the live IFPS list has no mini or snack cucumber row), and two store items that are not produce, a one-gallon water refill jug (Woodmans 100) and bulk candy (Woodmans 807). 28 bakery items joined on 2026-11-09 from the daily pack check, from a discount store's bake-off list (owner: \"Let's build the bakery pictures. Have them ready to roll if somebody has something in there.\"); the store sells them under its own numbers, so they carry no PLU. An empty bottle crate joined on 2026-11-10 (owner: \"Let's give them everything so everything has a picture.\"): the same store's row 2902 \"Träger leer\", the returnable crate a shopper brings back for the deposit; not produce, no PLU. 33 more bakery items joined on 2026-11-10 from Netto's bake-off list (owner: \"build the rest of Netto's bake-off\"), named from public Netto cashier card sets and Netto's own offer photos; the store sells them under its own numbers, so they carry no PLU. 17 more joined the same day from Netto's current flyers and its cake list (owner: \"11 current flyer items\", \"One chocolate muffin\", \"Six cakes\"). 15 more Netto items joined on 2026-11-10 (owner, asked what should happen with the items still left out: \"Draw all 15\"): best guesses from the product type, two from the name alone. Cut watermelon chunks joined on 2026-11-14 (owner: \"On my task pack, I have cut watermelon chunks.\"): a store's own number for cut fruit; the live IFPS list has no row for cut watermelon. Thirteen joined on 2026-11-16 from a store in northern Spain (owner: \"Make sure we have all the Christmas things they need.\" \"Including the seafood.\"): a polvorón, three Christmas sweets mixes (traditional, premium and mini; the store's \"SURTIDO MINI GRANEL\" is read as the mini mix, an uncertain reading), assorted sweet pastries, ham croquettes, squid strips (rabas), shrimp tails, a squid tube (pota), Argentine red shrimp (gambón) and gray clams, which are store items and not produce, plus fresh pochas beans and a pink tomato, which are produce; the store sells all thirteen under its own numbers, so they carry no PLU, and the live IFPS list was not queried again for pochas or a pink tomato in this unit. Three joined on 2026-12-03 from the daily pack check, for a Canadian store's pack (no frills): fresh fenugreek leaves (the store's 59994 \"menthi leaf\", methi), an Indian bitter melon (4857 \"Indian Karela\"; 4857 is an IFPS retailer-assigned code, so no PLU is taught) and Indian eggplants (58007 \"Indian eggplants\", the small round purple baingan); all three are produce the store sells under its own numbers, so they carry no PLU. A bare \"Karela\" row now picks the Indian bitter melon (the Indian name of the Indian gourd); the Chinese foo qua keeps its seed alias karela for search.",
+  "version": 15,
+  "note": "Graphics-only catalog entries: produce (Latin set 2026-09-14, Middle Eastern set 2026-10-06), and store items such as bakery (2026-10-05), with no global IFPS code (retailer-assigned at the store), pickable in the builder by name and alias, never taught as a PLU. desc is the render prompt and the picker search text. Hierba mora left this list on 2026-10-08: it is PLU 3483 (Solanum americanum on the live IFPS row), so the seed item purple_herb now uses hierba_mora.png, carries the entry's aliases, and its 'since' keeps the carried copies. A cacao pod joined on 2026-10-09 (a store sells it under its own number; the live IFPS list has no row for cacao or cocoa). Three joined on 2026-10-20 from the daily pack check: a Baladi cucumber (a store's own number; the live IFPS list has no Baladi row, its nearest is 4062 Green/Ridge/Short, already the plain Cucumber), walnuts in the shell (a store's own number; note the live IFPS list does carry 4943 Walnuts Regular, which the seed does not teach yet) and Montreal bagels (bakery). Walnuts in the shell left this list on 2026-10-21 (nuts-release): PLU 4943 Walnuts Regular is taught now, so the seed item walnuts uses walnuts_in_shell.png, carries the entry's English aliases (bare Nuez and Nueces stay off it: in Mexico plain nuez is the pecan; the Spanish table gives it nuez de Castilla and nuez con cáscara), and its since 101 keeps the carried copies. Three joined on 2026-11-08 from the daily pack check (owner: \"Yes, switch Gurke and add mini cucumbers\"; \"We're going to do that. Other items can be in there too. It works.\"): mini cucumbers (Edeka Jens 7136 \"Mini Gurke\"; the live IFPS list has no mini or snack cucumber row), and two store items that are not produce, a one-gallon water refill jug (Woodmans 100) and bulk candy (Woodmans 807). 28 bakery items joined on 2026-11-09 from the daily pack check, from a discount store's bake-off list (owner: \"Let's build the bakery pictures. Have them ready to roll if somebody has something in there.\"); the store sells them under its own numbers, so they carry no PLU. An empty bottle crate joined on 2026-11-10 (owner: \"Let's give them everything so everything has a picture.\"): the same store's row 2902 \"Träger leer\", the returnable crate a shopper brings back for the deposit; not produce, no PLU. 33 more bakery items joined on 2026-11-10 from Netto's bake-off list (owner: \"build the rest of Netto's bake-off\"), named from public Netto cashier card sets and Netto's own offer photos; the store sells them under its own numbers, so they carry no PLU. 17 more joined the same day from Netto's current flyers and its cake list (owner: \"11 current flyer items\", \"One chocolate muffin\", \"Six cakes\"). 15 more Netto items joined on 2026-11-10 (owner, asked what should happen with the items still left out: \"Draw all 15\"): best guesses from the product type, two from the name alone. Cut watermelon chunks joined on 2026-11-14 (owner: \"On my task pack, I have cut watermelon chunks.\"): a store's own number for cut fruit; the live IFPS list has no row for cut watermelon. Thirteen joined on 2026-11-16 from a store in northern Spain (owner: \"Make sure we have all the Christmas things they need.\" \"Including the seafood.\"): a polvorón, three Christmas sweets mixes (traditional, premium and mini; the store's \"SURTIDO MINI GRANEL\" is read as the mini mix, an uncertain reading), assorted sweet pastries, ham croquettes, squid strips (rabas), shrimp tails, a squid tube (pota), Argentine red shrimp (gambón) and gray clams, which are store items and not produce, plus fresh pochas beans and a pink tomato, which are produce; the store sells all thirteen under its own numbers, so they carry no PLU, and the live IFPS list was not queried again for pochas or a pink tomato in this unit. Three joined on 2026-12-03 from the daily pack check, for a Canadian store's pack (no frills): fresh fenugreek leaves (the store's 59994 \"menthi leaf\", methi), an Indian bitter melon (4857 \"Indian Karela\"; 4857 is an IFPS retailer-assigned code, so no PLU is taught) and Indian eggplants (58007 \"Indian eggplants\", the small round purple baingan); all three are produce the store sells under its own numbers, so they carry no PLU. A bare \"Karela\" row now picks the Indian bitter melon (the Indian name of the Indian gourd); the Chinese foo qua keeps its seed alias karela for search. Four joined on 2026-12-13 for a Los Angeles store's pack (Superior Grocers; owner: \"Yes, add them\"): dry black beans (4535), dry pinto beans (4503), dry Peruvian beans (4505, mayocoba) and Mexican green onions (4669, the ones with round white bulbs). All four codes are retailer-assigned on the live IFPS list, so no PLU is taught.",
   "items": [
     {
       "id": "jocote",
@@ -2717,6 +2717,87 @@
       ],
       "desc": "indian eggplants (baingan, brinjal) are little round to egg-shaped eggplants about 6 to 8 cm long, glossy deep violet-maroon with faint paler streaks, each with a spiky green calyx and a thick green stem; shown as a group of three. Rounder than the long thin japanese or chinese eggplant and far shorter than the black globe eggplant; not green and white like the thai eggplant.",
       "since": 121
+    },
+    {
+      "id": "beans_black_dry",
+      "name": "Dry Black Beans",
+      "category": "vegetable",
+      "section": "Peas & Beans",
+      "image": "beans_black_dry.png",
+      "aliases": [
+        "Black beans",
+        "Black bean",
+        "Beans black",
+        "Dried black beans",
+        "Black turtle beans",
+        "Frijol negro",
+        "Frijoles negros",
+        "Frijol negro seco",
+        "Habichuelas negras",
+        "Caraotas negras"
+      ],
+      "desc": "a small heaped pile of dry black beans (frijol negro) sold loose: many small oval satin jet black beans, each with a tiny white eye. Dry and hard, no pods. Not a long dark vanilla bean.",
+      "since": 122
+    },
+    {
+      "id": "beans_pinto_dry",
+      "name": "Dry Pinto Beans",
+      "category": "vegetable",
+      "section": "Peas & Beans",
+      "image": "beans_pinto_dry.png",
+      "aliases": [
+        "Pinto beans",
+        "Pinto bean",
+        "Beans pinto",
+        "Dried pinto beans",
+        "Pinto",
+        "Frijol pinto",
+        "Frijoles pintos",
+        "Frijol pinto seco"
+      ],
+      "desc": "a small heaped pile of dry pinto beans (frijol pinto) sold loose: many medium oval light tan beans with fine brown speckles. Dry and hard, no pods. Not pink and wine red like cranberry beans.",
+      "since": 122
+    },
+    {
+      "id": "beans_peruvian_dry",
+      "name": "Dry Peruvian Beans",
+      "category": "vegetable",
+      "section": "Peas & Beans",
+      "image": "beans_peruvian_dry.png",
+      "aliases": [
+        "Peruvian beans",
+        "Peruvian bean",
+        "Beans Peruvian",
+        "Mayocoba beans",
+        "Mayocoba",
+        "Peruano beans",
+        "Canary beans",
+        "Frijol peruano",
+        "Frijoles peruanos",
+        "Frijol mayocoba",
+        "Peruanos"
+      ],
+      "desc": "a small heaped pile of dry Peruvian beans (mayocoba, frijol peruano) sold loose: many medium plump oval beans of one even pale buttery cream color with a small white eye. Dry and hard, no speckles, no pods.",
+      "since": 122
+    },
+    {
+      "id": "onion_mexican_green",
+      "name": "Mexican Green Onions",
+      "category": "vegetable",
+      "section": "Onions, Garlic & Aromatics",
+      "image": "onion_mexican_green.png",
+      "aliases": [
+        "Mexican green onion",
+        "Green onion Mexican",
+        "Green onions Mexican",
+        "Mexican onion",
+        "Mexican onions",
+        "Knob onions",
+        "Knob onion",
+        "Mexican BBQ onions"
+      ],
+      "desc": "one bunch of Mexican green onions (cebollitas): about six onions tied together, each with a round white bulb 3 to 4 cm wide, short fine roots and long dark green leaves. The bulbs are far larger than on thin scallions.",
+      "since": 122
     }
   ]
 }

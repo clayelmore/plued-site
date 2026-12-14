@@ -2,7 +2,7 @@
   "version": 1,
   "generated_by": "tool/build_image_bounds.dart",
   "alpha_threshold": 128,
-  "image_count": 1252,
+  "image_count": 1256,
   "bounds": {
     "abate_fetel_pears.png": {
       "left": 0.263671875,
@@ -682,6 +682,12 @@
       "right": 0.58203125,
       "bottom": 0.93359375
     },
+    "beans_black_dry.png": {
+      "left": 0.0234375,
+      "top": 0.19140625,
+      "right": 0.9765625,
+      "bottom": 0.806640625
+    },
     "beans_chinese_long_snake.png": {
       "left": 0.400390625,
       "top": 0.037109375,
@@ -699,6 +705,18 @@
       "top": 0.150390625,
       "right": 0.703125,
       "bottom": 0.83203125
+    },
+    "beans_peruvian_dry.png": {
+      "left": 0.03125,
+      "top": 0.189453125,
+      "right": 0.96875,
+      "bottom": 0.8125
+    },
+    "beans_pinto_dry.png": {
+      "left": 0.0234375,
+      "top": 0.189453125,
+      "right": 0.9765625,
+      "bottom": 0.818359375
     },
     "beans_pole_runner_stick.png": {
       "left": 0.40234375,
@@ -4485,6 +4503,12 @@
       "top": 0.00390625,
       "right": 0.80859375,
       "bottom": 0.9609375
+    },
+    "onion_mexican_green.png": {
+      "left": 0.125,
+      "top": 0.0234375,
+      "right": 0.853515625,
+      "bottom": 0.966796875
     },
     "onions_bulb_4659.png": {
       "left": 0.19921875,

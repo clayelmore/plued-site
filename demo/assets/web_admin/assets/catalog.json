@@ -1,5 +1,5 @@
 {
-  "version": 39,
+  "version": 40,
   "items": [
     {
       "id": "abate_fetel_pears",
@@ -3921,7 +3921,9 @@
         "names": "Augenbohne|Augenbohnen|Schwarzaugenbohne|Kuhbohne|Schwarzaugenbohnen|Kuhbohnen|cornille|dolique à œil noir|niébé|pois à vache|cornilles|haricot à l'œil noir|haricots à l'œil noir|feijão-frade|feijão-fradinho|feijão-de-corda|feijão-verde|fagiolo dall'occhio|fagioli dall'occhio|fagiolo con l'occhio|fagioli occhio nero|fasola czarne oczko",
         "family": "",
         "words": "",
-        "es": "Frijol de ojo negro"
+        "es": "Frijol de ojo negro",
+        "phrases": "frijol|frijoles",
+        "needs": "eyed|eye|blackeyed|blackeye|cowpea|cowpeas|ojo|carita|caritas|augenbohne|augenbohnen|schwarzaugenbohne|schwarzaugenbohnen|kuhbohne|kuhbohnen|cornille|cornilles|niebe|vache|oeil|œil|frade|fradinho|corda|occhio|oczko"
       },
       "common": true,
       "concept": "blackeyed_peas"
@@ -9141,6 +9143,94 @@
         "es": "Tomate seco"
       },
       "concept": "dried_tomatoes"
+    },
+    {
+      "id": "beans_black_dry",
+      "plu": "",
+      "name": "Dry Black Beans",
+      "category": "vegetable",
+      "aliases": [
+        "Black beans",
+        "Black bean",
+        "Beans black",
+        "Dried black beans",
+        "Black turtle beans",
+        "Frijol negro",
+        "Frijoles negros",
+        "Frijol negro seco",
+        "Habichuelas negras",
+        "Caraotas negras"
+      ],
+      "image": "beans_black_dry.png",
+      "desc": "a small heaped pile of dry black beans (frijol negro) sold loose: many small oval satin jet black beans, each with a tiny white eye. dry and hard, no pods. not a long dark vanilla bean.",
+      "section": "Peas & Beans",
+      "size": "",
+      "since": 122,
+      "search": {
+        "names": "",
+        "family": "Bohne|Bohnen|Grüne Bohne|Grüne Bohnen|Fisole|Fisolen|Buschbohnen|Stangenbohnen|Keniabohnen|haricot|haricots|haricot vert|haricots verts|haricot princesse|haricots princesses|fève verte|fèves vertes|haricots français|feijão|feijão-verde|vagem|vagens|fagiolo|fagioli|fagiolino|fagiolini|fasola|fasolka|fasolka szparagowa",
+        "words": "schwarz schwarze schwarzer schwarzes getrocknet getrocknete trocken noir noire noirs noires séché séchée séchés séchées sec sèche secs sèches preto preta pretos pretas negro negra seco seca secos secas desidratado desidratados desidratada desidratadas passa passas nero nera neri nere secco secca secchi secche essiccato essiccata essiccati essiccate disidratato disidratata disidratati disidratate czarny czarna czarne ciemny ciemna ciemne suszony suszona suszone",
+        "phrases": "black beans|black bean|beans black|bean black|dry black beans|dried black beans|black beans dry|beans black dry|dry beans black|bulk black beans|black beans bulk|black beans 1 lb|black beans per lb|black turtle beans|frijol negro|frijoles negros|frijol negro seco|habichuelas negras",
+        "needs": "caraota|caraotas|turtle"
+      }
+    },
+    {
+      "id": "beans_peruvian_dry",
+      "plu": "",
+      "name": "Dry Peruvian Beans",
+      "category": "vegetable",
+      "aliases": [
+        "Peruvian beans",
+        "Peruvian bean",
+        "Beans Peruvian",
+        "Mayocoba beans",
+        "Mayocoba",
+        "Peruano beans",
+        "Canary beans",
+        "Frijol peruano",
+        "Frijoles peruanos",
+        "Frijol mayocoba",
+        "Peruanos"
+      ],
+      "image": "beans_peruvian_dry.png",
+      "desc": "a small heaped pile of dry peruvian beans (mayocoba, frijol peruano) sold loose: many medium plump oval beans of one even pale buttery cream color with a small white eye. dry and hard, no speckles, no pods.",
+      "section": "Peas & Beans",
+      "size": "",
+      "since": 122,
+      "search": {
+        "names": "",
+        "family": "Bohne|Bohnen|Grüne Bohne|Grüne Bohnen|Fisole|Fisolen|Buschbohnen|Stangenbohnen|Keniabohnen|haricot|haricots|haricot vert|haricots verts|haricot princesse|haricots princesses|fève verte|fèves vertes|haricots français|feijão|feijão-verde|vagem|vagens|fagiolo|fagioli|fagiolino|fagiolini|fasola|fasolka|fasolka szparagowa",
+        "words": "getrocknet getrocknete trocken séché séchée séchés séchées sec sèche secs sèches seco seca secos secas desidratado desidratados desidratada desidratadas passa passas secco secca secchi secche essiccato essiccata essiccati essiccate disidratato disidratata disidratati disidratate suszony suszona suszone",
+        "phrases": "peruvian beans|peruvian bean|beans peruvian|bean peruvian|dry peruvian beans|dried peruvian beans|peruano beans|canary beans|frijol peruano|frijoles peruanos|frijol peruano seco|peruanos",
+        "needs": "mayocoba|mayacoba"
+      }
+    },
+    {
+      "id": "beans_pinto_dry",
+      "plu": "",
+      "name": "Dry Pinto Beans",
+      "category": "vegetable",
+      "aliases": [
+        "Pinto beans",
+        "Pinto bean",
+        "Beans pinto",
+        "Dried pinto beans",
+        "Pinto",
+        "Frijol pinto",
+        "Frijoles pintos",
+        "Frijol pinto seco"
+      ],
+      "image": "beans_pinto_dry.png",
+      "desc": "a small heaped pile of dry pinto beans (frijol pinto) sold loose: many medium oval light tan beans with fine brown speckles. dry and hard, no pods. not pink and wine red like cranberry beans.",
+      "section": "Peas & Beans",
+      "size": "",
+      "since": 122,
+      "search": {
+        "names": "",
+        "family": "Bohne|Bohnen|Grüne Bohne|Grüne Bohnen|Fisole|Fisolen|Buschbohnen|Stangenbohnen|Keniabohnen|haricot|haricots|haricot vert|haricots verts|haricot princesse|haricots princesses|fève verte|fèves vertes|haricots français|feijão|feijão-verde|vagem|vagens|fagiolo|fagioli|fagiolino|fagiolini|fasola|fasolka|fasolka szparagowa",
+        "words": "getrocknet getrocknete trocken séché séchée séchés séchées sec sèche secs sèches seco seca secos secas desidratado desidratados desidratada desidratadas passa passas secco secca secchi secche essiccato essiccata essiccati essiccate disidratato disidratata disidratati disidratate suszony suszona suszone",
+        "needs": "pinto|pintos"
+      }
     },
     {
       "id": "durondeau_pears",
@@ -18909,6 +18999,35 @@
       "concept": "piel_de_sapo_melon"
     },
     {
+      "id": "onion_mexican_green",
+      "plu": "",
+      "name": "Mexican Green Onions",
+      "category": "vegetable",
+      "aliases": [
+        "Mexican green onion",
+        "Green onion Mexican",
+        "Green onions Mexican",
+        "Mexican onion",
+        "Mexican onions",
+        "Knob onions",
+        "Knob onion",
+        "Mexican BBQ onions"
+      ],
+      "image": "onion_mexican_green.png",
+      "desc": "one bunch of mexican green onions (cebollitas): about six onions tied together, each with a round white bulb 3 to 4 cm wide, short fine roots and long dark green leaves. the bulbs are far larger than on thin scallions.",
+      "section": "Onions, Garlic & Aromatics",
+      "size": "",
+      "since": 122,
+      "search": {
+        "names": "",
+        "family": "Frühlingszwiebel|Frühlingszwiebeln|Lauchzwiebel|Lauchzwiebeln|Jungzwiebel|Jungzwiebeln|Bundzwiebel|Bundzwiebeln|oignon vert|oignons verts|ciboule|cébette|oignon nouveau|oignon botte|oignon en botte|oignons en botte|oignon frais|oignon fane|échalote|échalotes|cebolinha|cebolete|ceboleta|cipollotto|cipollotti|zielona cebulka|dymka|cebula dymka|cebulka dymka",
+        "words": "grün grüne grüner grünes vert verte verts vertes verde verdes verdi zielony zielona zielone",
+        "secondary": "échalote|échalotes",
+        "phrases": "mexican green onion|mexican green onions|green onion mexican|green onions mexican|mexican onion|mexican onions|onion mexican|onions mexican|mexican bbq onions",
+        "needs": "knob"
+      }
+    },
+    {
       "id": "meyer_lemons",
       "plu": "3626",
       "name": "Meyer Lemons",
@@ -21487,7 +21606,8 @@
         "names": "Papaya|Papayas|papaye|papayes|mamão|mamões|papaia|papaias|papaie|papaja|papaje",
         "family": "",
         "words": "",
-        "es": "Papaya mexicana para cocinar"
+        "es": "Papaya mexicana para cocinar",
+        "defaults": "mexican"
       },
       "concept": "papaya_cooking_mexican"
     },
@@ -32527,7 +32647,8 @@
         "names": "Vanille|Vanilleschote|Vanilleschoten|gousse de vanille|gousses de vanille|baunilha|fava de baunilha|bacca di vaniglia|bacche di vaniglia|baccello di vaniglia|baccelli di vaniglia|stecca di vaniglia|wanilia|laska wanilii|laski wanilii",
         "family": "",
         "words": "",
-        "es": "Vaina de vainilla"
+        "es": "Vaina de vainilla",
+        "needs": "vanilla|vainilla|vanille|vanilleschote|vanilleschoten|baunilha|vaniglia|wanilia|wanilii"
       },
       "concept": "vanilla_bean"
     },
